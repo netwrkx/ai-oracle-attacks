@@ -1,0 +1,28 @@
+{
+ "model": "lstm_price",
+ "runs": 10000,
+ "threads": 2,
+ "plain": {
+  "median_ms": 0.159347,
+  "p95_ms": 0.22839939999999995,
+  "mean_ms": 0.17462409969999998
+ },
+ "filter_only": {
+  "median_ms": 0.04012,
+  "p95_ms": 0.07963769999999994,
+  "mean_ms": 0.0464195166
+ },
+ "filtered": {
+  "median_ms": 0.1953695,
+  "p95_ms": 0.27510074999999995,
+  "mean_ms": 0.21581529029999996
+ },
+ "paired_added": {
+  "median_ms": 0.0294445,
+  "p95_ms": 0.10672454999999999,
+  "mean_ms": 0.041191190600000004
+ },
+ "block_time_s": 12.0,
+ "added_as_share_of_block_pct": 0.00088937125,
+ "note": "paired_added is the per-run difference filtered - plain; its median need not equal the difference of the medians."
+}

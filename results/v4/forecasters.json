@@ -1,0 +1,114 @@
+{
+ "info": {
+  "rows": 8760,
+  "first": "2025-11-01 00:00:00+00:00",
+  "last": "2026-10-31 23:00:00+00:00",
+  "n_train": 5783,
+  "n_val": 1488,
+  "n_test": 1464,
+  "split_bounds": [
+   "2026-07-01 00:00:00+00:00",
+   "2026-09-01 00:00:00+00:00"
+  ],
+  "file_sha256": {
+   "ETHUSDT-1h-2025-11.csv": "bec5fb7c8e202cbcb90782d631ffc2b10c2ad482e9ead3df0774a4f23558bb75",
+   "ETHUSDT-1h-2025-12.csv": "46d99aa8dc5afd29b7ba511bd49f74277b3f82ff2621c386ce07d6eb8090cfb5",
+   "ETHUSDT-1h-2026-01.csv": "039725ef8d655855ab0f6a38e5351564364e2cd1b560afa2f85dbce7413ea190",
+   "ETHUSDT-1h-2026-02.csv": "5b464b2293a233dc4b41bc0678e85d0ff1d949ad592153d04e9c6e1509ce9019",
+   "ETHUSDT-1h-2026-03.csv": "38bf36aad633b4c4fce4d42c522d11b0a32f26caa86f78f5857daf5bb9b5cb85",
+   "ETHUSDT-1h-2026-04.csv": "97f96273adc91f6863cdde3285f675e667405a31a38cc2e85dc200b2e317ccca",
+   "ETHUSDT-1h-2026-05.csv": "1b94e1a76eee0dcd69026167e7842a93e1c7ac2adb2524279b8c77e97c9c18c9",
+   "ETHUSDT-1h-2026-06.csv": "0d644cfce53cc567c9d0a1d2186f3898886642b00ad1240a378c9e087298956e",
+   "ETHUSDT-1h-2026-07.csv": "cd9199f45b80ccbd7f0d76ff41b190edb1a7afb9090b03445c88e956f5facc27",
+   "ETHUSDT-1h-2026-08.csv": "b54024ef5cf0fda17555e9ece5ae36ac8fe9f93393e950f5e8942ea42aa8ac12",
+   "ETHUSDT-1h-2026-09.csv": "e05983eb48792dceafec067f5bf110c31f53305ebc0df6288248bedbe06cc246",
+   "ETHUSDT-1h-2026-10.csv": "60fe6e06ab60e3fe746e5ef75c5d5863e5269b73e8f6cc3bd6fc5e4217032a5e"
+  },
+  "versions": {
+   "python": "3.13.18",
+   "torch": "2.15.0+cu132",
+   "numpy": "2.5.3",
+   "pandas": "3.0.5"
+  }
+ },
+ "forecasters": {
+  "naive": {
+   "val_rmse": 10.567478044173843,
+   "test_rmse": 12.039476602683786,
+   "test_mae": 7.798829845991291,
+   "naive_test_rmse": 12.039479135543665,
+   "naive_val_rmse": 10.567478940405515,
+   "naive_test_mae": 7.798831967213115,
+   "dir_acc": null,
+   "rmse_gain_pct": 2.103795231356287e-05,
+   "dm": {
+    "dm_stat": -1.3924188446440868,
+    "p_one_sided": 0.08200359590554851,
+    "mean_loss_diff": -6.098862096917879e-05
+   }
+  },
+  "lstm_price": {
+   "val_rmse": 10.545603399381141,
+   "test_rmse": 12.056767692422882,
+   "test_mae": 7.828525504023649,
+   "naive_test_rmse": 12.039479135543665,
+   "naive_val_rmse": 10.567478940405515,
+   "naive_test_mae": 7.798831967213115,
+   "dir_acc": 0.4842896174863388,
+   "rmse_gain_pct": -0.14359887736485888,
+   "dm": {
+    "dm_stat": 0.5895657509487863,
+    "p_one_sided": 0.72221357426089,
+    "mean_loss_diff": 0.4165893338609394
+   }
+  },
+  "lstm_feat": {
+   "val_rmse": 10.564911048977388,
+   "test_rmse": 12.02550660212588,
+   "test_mae": 7.786658561998377,
+   "naive_test_rmse": 12.039479135543665,
+   "naive_val_rmse": 10.567478940405515,
+   "naive_test_mae": 7.798831967213115,
+   "dir_acc": 0.5191256830601093,
+   "rmse_gain_pct": 0.11605596272462604,
+   "dm": {
+    "dm_stat": -0.9658716551836387,
+    "p_one_sided": 0.16713401885924478,
+    "mean_loss_diff": -0.3362488174181035
+   }
+  },
+  "ridge_price": {
+   "val_rmse": 10.589069736385074,
+   "test_rmse": 12.04005034111574,
+   "test_mae": 7.8089065968664615,
+   "naive_test_rmse": 12.039479135543665,
+   "naive_val_rmse": 10.567478940405515,
+   "naive_test_mae": 7.798831967213115,
+   "dir_acc": 0.49453551912568305,
+   "rmse_gain_pct": -0.004744437576098548,
+   "dm": {
+    "dm_stat": 0.05952207193122538,
+    "p_one_sided": 0.5237277925519512,
+    "mean_loss_diff": 0.013754361409973126
+   },
+   "ridge_alpha": 100000
+  },
+  "ridge_feat": {
+   "val_rmse": 10.582836492786521,
+   "test_rmse": 12.040514411298636,
+   "test_mae": 7.805619943754269,
+   "naive_test_rmse": 12.039479135543665,
+   "naive_val_rmse": 10.567478940405515,
+   "naive_test_mae": 7.798831967213115,
+   "dir_acc": 0.49385245901639346,
+   "rmse_gain_pct": -0.008599007841736395,
+   "dm": {
+    "dm_stat": 0.1163635326897343,
+    "p_one_sided": 0.5463097969412247,
+    "mean_loss_diff": 0.02492943349889094
+   },
+   "ridge_alpha": 100000
+  }
+ },
+ "selected_feature_model": "lstm_feat"
+}

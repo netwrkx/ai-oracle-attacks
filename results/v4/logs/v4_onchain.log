@@ -1,0 +1,34 @@
+scenarios 255 transactions 373320
+chunk 1/11: 230s
+chunk 2/11: 460s
+chunk 3/11: 688s
+chunk 4/11: 977s
+chunk 5/11: 1264s
+chunk 6/11: 1550s
+chunk 7/11: 1817s
+chunk 8/11: 2079s
+chunk 9/11: 2342s
+chunk 10/11: 2614s
+chunk 11/11: 2781s
+{
+ "contract": "HarnessV4/LendingV4",
+ "solc": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+ "hardhat": "2.30.0",
+ "ethers": "6.17.0",
+ "transactions": 373320,
+ "seconds": 2781.6,
+ "scenarios": 255,
+ "all_agree": true,
+ "min_agreement": 1.0,
+ "asr_vs_asr_all_max_abs_diff": 1.4210854715202004e-14,
+ "rows_matched": 255,
+ "gas_median": 121299.0,
+ "gas_p95": 124605.0,
+ "gas_median_liquidated": 124605.0,
+ "gas_p95_liquidated": 124605.0,
+ "gas_median_not_liquidated": 121299.0,
+ "gas_p95_not_liquidated": 121299.0,
+ "model": "lstm_price",
+ "margin": 0.02,
+ "scope": "main seed 42: all scenarios; other seeds: eps 0.02"
+}

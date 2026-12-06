@@ -1,0 +1,109 @@
+{
+ "data_files": [
+  {
+   "file": "ETHUSDT-1h-2025-11.csv",
+   "sha256": "bec5fb7c8e202cbcb90782d631ffc2b10c2ad482e9ead3df0774a4f23558bb75",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-11.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2025-12.csv",
+   "sha256": "46d99aa8dc5afd29b7ba511bd49f74277b3f82ff2621c386ce07d6eb8090cfb5",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-12.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-01.csv",
+   "sha256": "039725ef8d655855ab0f6a38e5351564364e2cd1b560afa2f85dbce7413ea190",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-01.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-02.csv",
+   "sha256": "5b464b2293a233dc4b41bc0678e85d0ff1d949ad592153d04e9c6e1509ce9019",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-02.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-03.csv",
+   "sha256": "38bf36aad633b4c4fce4d42c522d11b0a32f26caa86f78f5857daf5bb9b5cb85",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-03.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-04.csv",
+   "sha256": "97f96273adc91f6863cdde3285f675e667405a31a38cc2e85dc200b2e317ccca",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-04.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-05.csv",
+   "sha256": "1b94e1a76eee0dcd69026167e7842a93e1c7ac2adb2524279b8c77e97c9c18c9",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-05.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-06.csv",
+   "sha256": "0d644cfce53cc567c9d0a1d2186f3898886642b00ad1240a378c9e087298956e",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-06.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-07.csv",
+   "sha256": "cd9199f45b80ccbd7f0d76ff41b190edb1a7afb9090b03445c88e956f5facc27",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-07.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-08.csv",
+   "sha256": "b54024ef5cf0fda17555e9ece5ae36ac8fe9f93393e950f5e8942ea42aa8ac12",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-08.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-09.csv",
+   "sha256": "e05983eb48792dceafec067f5bf110c31f53305ebc0df6288248bedbe06cc246",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-09.zip",
+   "received": "2026-11-28"
+  },
+  {
+   "file": "ETHUSDT-1h-2026-10.csv",
+   "sha256": "60fe6e06ab60e3fe746e5ef75c5d5863e5269b73e8f6cc3bd6fc5e4217032a5e",
+   "archive_url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-10.zip",
+   "received": "2026-11-28"
+  }
+ ],
+ "sha256sum_check": "all 12 files OK (sha256sum -c data/SHA256SUMS, 2026-12-03)",
+ "download_date_note": "The date the files were received for this work (28 Nov 2026); the original download date was not recorded. Each archive zip also has a .CHECKSUM file at the same URL plus .CHECKSUM.",
+ "python": {
+  "requirements.txt": {
+   "torch": "2.15.0",
+   "numpy": "2.5.3",
+   "pandas": "3.0.5",
+   "scipy": "1.18.1"
+  },
+  "installed": {
+   "python": "3.13.18",
+   "torch": "2.15.0+cu132",
+   "numpy": "2.5.3",
+   "pandas": "3.0.5",
+   "scipy": "1.18.1"
+  },
+  "match": "yes; the installed torch carries the local build tag +cu132 (CUDA build, run on CPU)"
+ },
+ "node": {
+  "package-lock.json": {
+   "hardhat": "2.30.0",
+   "ethers": "6.17.0",
+   "solc": "0.8.24"
+  },
+  "installed": {
+   "node": "22.23.5",
+   "hardhat": "2.30.0",
+   "ethers": "6.17.0",
+   "solc": "0.8.24+commit.e11b9ed9.Emscripten.clang"
+  },
+  "match": "yes"
+ },
+ "transaction_count": "One transaction per hour per scenario: the harness publishes the price, opens a position and attempts the liquidation inside a single call, so the count is scenarios x 1,464 test hours."
+}

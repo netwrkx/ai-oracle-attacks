@@ -1,0 +1,22 @@
+{
+ "contract": "HarnessV4/LendingV4",
+ "solc": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+ "hardhat": "2.30.0",
+ "ethers": "6.17.0",
+ "transactions": 373320,
+ "seconds": 2781.6,
+ "scenarios": 255,
+ "all_agree": true,
+ "min_agreement": 1.0,
+ "asr_vs_asr_all_max_abs_diff": 1.4210854715202004e-14,
+ "rows_matched": 255,
+ "gas_median": 121299.0,
+ "gas_p95": 124605.0,
+ "gas_median_liquidated": 124605.0,
+ "gas_p95_liquidated": 124605.0,
+ "gas_median_not_liquidated": 121299.0,
+ "gas_p95_not_liquidated": 121299.0,
+ "model": "lstm_price",
+ "margin": 0.02,
+ "scope": "main seed 42: all scenarios; other seeds: eps 0.02"
+}

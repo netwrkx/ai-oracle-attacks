@@ -1,0 +1,12 @@
+{
+ "model": "lstm_price",
+ "seed": 42,
+ "eps": 0.02,
+ "thr": "frr5",
+ "quantity": "A_minus_C(best_with_analytic)",
+ "block_hours": 24,
+ "resamples": 2000,
+ "estimate": 9.084699453551913,
+ "ci_lo": 5.46448087431694,
+ "ci_hi": 13.253073770491795
+}

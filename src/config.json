@@ -1,0 +1,126 @@
+{
+ "main_seed": 42,
+ "seeds": [
+  42,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "window_returns": 24,
+ "attack_last_k": 3,
+ "reference_returns": 21,
+ "split_months": {
+  "train": 8,
+  "val": 2,
+  "test": 2
+ },
+ "lstm": {
+  "hidden": 32,
+  "epochs": 40,
+  "batch": 128,
+  "lr": 0.002
+ },
+ "ridge_alphas": [
+  0.1,
+  1,
+  10,
+  100,
+  1000,
+  10000,
+  100000
+ ],
+ "eps_grid": [
+  0.001,
+  0.0025,
+  0.005,
+  0.0075,
+  0.01,
+  0.0125,
+  0.015,
+  0.0175,
+  0.02,
+  0.0225,
+  0.025,
+  0.0275,
+  0.03,
+  0.0325,
+  0.035,
+  0.04
+ ],
+ "margins": [
+  0.01,
+  0.02,
+  0.03
+ ],
+ "main_margin": 0.02,
+ "frr_targets": {
+  "frr5": 0.05,
+  "frr1": 0.01
+ },
+ "pgd": {
+  "steps": 50,
+  "alpha_factor": 2.5,
+  "random_start": true
+ },
+ "adaptive_pgd": {
+  "steps": 80,
+  "alpha_factor": 2.5,
+  "alpha_steps": 30,
+  "penalty": 0.05,
+  "slack": 0.98,
+  "restarts": 1
+ },
+ "line_search": {
+  "scales": 101,
+  "shapes": {
+   "flat": [
+    1,
+    1,
+    1
+   ],
+   "ramp": [
+    0.3333333333,
+    0.6666666667,
+    1
+   ],
+   "last": [
+    0,
+    0,
+    1
+   ]
+  },
+  "use_pgd_direction": true
+ },
+ "ablation": {
+  "eps": [
+   0.01,
+   0.02,
+   0.03
+  ],
+  "penalty": [
+   0.01,
+   0.05,
+   0.2
+  ],
+  "steps": [
+   80,
+   200
+  ],
+  "restarts": [
+   1,
+   5
+  ]
+ },
+ "bootstrap": {
+  "block_hours": 24,
+  "resamples": 2000
+ },
+ "dm_hac_lag": 24,
+ "latency_runs": 1000
+}

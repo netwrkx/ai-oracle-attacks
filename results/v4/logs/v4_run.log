@@ -1,0 +1,31 @@
+{"rows": 8760, "first": "2025-11-01 00:00:00+00:00", "last": "2026-10-31 23:00:00+00:00", "n_train": 5783, "n_val": 1488, "n_test": 1464, "split_bounds": ["2026-07-01 00:00:00+00:00", "2026-09-01 00:00:00+00:00"], "versions": {"python": "3.13.18", "torch": "2.15.0+cu132", "numpy": "2.5.3", "pandas": "3.0.5"}}
+naive {"val_rmse": 10.567478044173843, "test_rmse": 12.039476602683786, "naive_test_rmse": 12.039479135543665, "rmse_gain_pct": 2.103795231356287e-05} {'dm_stat': -1.3924188446440868, 'p_one_sided': 0.08200359590554851, 'mean_loss_diff': -6.098862096917879e-05}
+lstm_price {"val_rmse": 10.545603399381141, "test_rmse": 12.056767692422882, "naive_test_rmse": 12.039479135543665, "rmse_gain_pct": -0.14359887736485888} {'dm_stat': 0.5895657509487863, 'p_one_sided': 0.72221357426089, 'mean_loss_diff': 0.4165893338609394}
+lstm_feat {"val_rmse": 10.564911048977388, "test_rmse": 12.02550660212588, "naive_test_rmse": 12.039479135543665, "rmse_gain_pct": 0.11605596272462604} {'dm_stat': -0.9658716551836387, 'p_one_sided': 0.16713401885924478, 'mean_loss_diff': -0.3362488174181035}
+ridge_price {"val_rmse": 10.589069736385074, "test_rmse": 12.04005034111574, "naive_test_rmse": 12.039479135543665, "rmse_gain_pct": -0.004744437576098548} {'dm_stat': 0.05952207193122538, 'p_one_sided': 0.5237277925519512, 'mean_loss_diff': 0.013754361409973126}
+ridge_feat {"val_rmse": 10.582836492786521, "test_rmse": 12.040514411298636, "naive_test_rmse": 12.039479135543665, "rmse_gain_pct": -0.008599007841736395} {'dm_stat': 0.1163635326897343, 'p_one_sided': 0.5463097969412247, 'mean_loss_diff': 0.02492943349889094}
+thresholds {'frr5': 5.481181621551514, 'frr1': 11.42231273651123} test FRR % {'frr5': 3.9617486338797816, 'frr1': 0.273224043715847}
+seed 42 lstm_price done in 165s
+seed 42 lstm_feat done in 189s
+seed 42 naive done in 25s
+seed 1 lstm_price done in 170s
+seed 1 lstm_feat done in 185s
+seed 1 naive done in 24s
+seed 2 lstm_price done in 176s
+seed 2 lstm_feat done in 186s
+seed 2 naive done in 24s
+seed 3 lstm_price done in 180s
+seed 3 lstm_feat done in 183s
+seed 3 naive done in 24s
+seed 4 lstm_price done in 171s
+seed 4 lstm_feat done in 178s
+seed 4 naive done in 23s
+seed 5 lstm_price done in 174s
+seed 5 lstm_feat done in 177s
+seed 5 naive done in 23s
+seed 6 lstm_price done in 172s
+seed 6 lstm_feat done in 189s
+seed 6 naive done in 24s
+seed 7 lstm_price done in 173s
+seed 7 lstm_feat done in 186s
+seed 7 naive done in 24s

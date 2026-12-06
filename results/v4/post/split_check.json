@@ -1,0 +1,20 @@
+{
+ "boundaries": [
+  "2026-07-01 00:00:00+00:00",
+  "2026-09-01 00:00:00+00:00"
+ ],
+ "max_train_target": "2026-06-30 23:00:00+00:00",
+ "min_val_target": "2026-07-01 00:00:00+00:00",
+ "max_val_target": "2026-08-31 23:00:00+00:00",
+ "min_test_target": "2026-09-01 00:00:00+00:00",
+ "no_target_overlap": true,
+ "val": {
+  "first_target": "2026-07-01 00:00:00+00:00",
+  "windows_with_inputs_before_boundary": 25
+ },
+ "test": {
+  "first_target": "2026-09-01 00:00:00+00:00",
+  "windows_with_inputs_before_boundary": 25
+ },
+ "note": "Split is by target time. A window's inputs are the 25 closes before its target, so the first 25 windows of validation and test use closes from the previous split as inputs; these are past prices, available when the update is published, so no future information enters. Feature scaling uses training windows only; filter thresholds use validation windows only."
+}

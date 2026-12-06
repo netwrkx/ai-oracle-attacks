@@ -1,0 +1,17 @@
+{
+  "name": "ai-oracle-attacks",
+  "version": "1.0.0",
+  "description": "Hardhat replay of attacked ML-oracle prices against a lending contract",
+  "scripts": {
+    "replay": "node onchain.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "hardhat": "^2.30.0",
+    "solc": "^0.8.24"
+  },
+  "private": true
+}
