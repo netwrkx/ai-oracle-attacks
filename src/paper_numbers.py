@@ -335,7 +335,65 @@ if os.path.exists(f"{OC}/meta.json"):
     app.append(dict(title="On-chain replay with the richer lending contract, main seed, 2% margin", head=N["tchain"]["head"], rows=N["tchain"]["rows"], widths=[2, 1, 1, 1.5, 1.2, 1]))
     rows = [[f"{s}", f1(v["A"]), f1(v["B"]), f1(v["C"])] for s, v in per_seed.items()]
     app.append(dict(title="On-chain success (%) at ε = 2% for every seed, 2% margin, 5% filter", head=["Seed", "A, PGD", "B, unaware", "C, adaptive"], rows=rows, widths=[1, 1, 1, 1]))
+# ---------------------------------------------------------------- multi-hour campaigns (src/campaign.py)
+CP = f"{R}/campaign"
+if os.path.exists(f"{CP}/campaign.csv"):
+    cp = pd.read_csv(f"{CP}/campaign.csv"); bs = pd.read_csv(f"{CP}/benign_sequential.csv"); cmeta = O.read_json(f"{CP}/campaign_meta.json")
+    lp = cp[cp.model == "lstm_price"]
+
+    E3 = 0.03   # campaigns are reported one grid step above the 2% margin, where all three oracles behave alike
+    def cq(defn, H, eps=E3, m=0.02, col="success_pct", model="lstm_price", agg="mean"):
+        q = cp[(cp.model == model) & (cp.defence == defn) & (cp.H == H) & np.isclose(cp.eps, eps) & np.isclose(cp.margin, m)][col]
+        assert len(q), (defn, H, eps, m, model)
+        return float(getattr(q, agg)())
+    Hs = [1, 2, 3, 6, 12, 24]
+    curve = lambda d, eps=E3, m=0.02: {f"h{h}": cq(d, h, eps, m) for h in Hs}
+    bl = bs[bs.model == "lstm_price"].drop(columns=["model"]).groupby("defence").agg(["mean", "min", "max"])
+    N["camp"] = dict(seeds=int(lp.seed.nunique()), n_starts=int(cmeta["n_starts"]), stride=int(cmeta["stride"]), grid=int(cmeta["grid"]),
+                     none=curve("none"), z5=curve("z5"), z1=curve("z1"), dc5=curve("dev5_clamp"), dc1=curve("dev1_clamp"), zdc5=curve("z5+dev5_clamp"),
+                     dh5=curve("dev5_hold"), base24={d: cq(d, 24, col="baseline_pct") for d in cmeta["defences"]},
+                     dc5_lo=cq("dev5_clamp", 3, agg="min"), dc5_hi=cq("dev5_clamp", 3, agg="max"),
+                     z5_med_h=cq("z5", 24, col="median_hours"), dc5_med_h=cq("dev5_clamp", 24, col="median_hours"),
+                     hold=dict(held=float(bl.loc["dev5_hold", ("held_pct", "mean")]), longest_mean=float(bl.loc["dev5_hold", ("longest_held_h", "mean")]),
+                               longest_max=int(bl.loc["dev5_hold", ("longest_held_h", "max")]), held1=float(bl.loc["dev1_hold", ("held_pct", "mean")]),
+                               liq2=float(bl.loc["dev5_hold", ("liq_m2_pct", "mean")])),
+                     clamp=dict(gt1=float(bl.loc["dev5_clamp", ("dev_gt1_pct", "mean")]), gt2=float(bl.loc["dev5_clamp", ("dev_gt2_pct", "mean")]),
+                                liq2=float(bl.loc["dev5_clamp", ("liq_m2_pct", "mean")]), liq2_d1=float(bl.loc["dev1_clamp", ("liq_m2_pct", "mean")])),
+                     z5_benign_liq2=float(bl.loc["z5", ("liq_m2_pct", "mean")]),
+                     m5=dict(none=curve("none", 0.06, 0.05), z5=curve("z5", 0.06, 0.05), dc5=curve("dev5_clamp", 0.06, 0.05), zdc5=curve("z5+dev5_clamp", 0.06, 0.05),
+                             below_z5=cq("z5", 24, 0.04, 0.05), below_dc5=cq("dev5_clamp", 24, 0.04, 0.05)),
+                     m10=dict(none=curve("none", 0.11, 0.10), z5=curve("z5", 0.11, 0.10), dc5=curve("dev5_clamp", 0.11, 0.10), zdc5=curve("z5+dev5_clamp", 0.11, 0.10)),
+                     below2=dict(z5=cq("z5", 24, 0.01, 0.02), z5_base=cq("z5", 24, 0.01, 0.02, col="baseline_pct"), z5_exc=cq("z5", 24, 0.01, 0.02, col="excess_pct"),
+                                 dc5=cq("dev5_clamp", 24, 0.01, 0.02), dc5_exc=cq("dev5_clamp", 24, 0.01, 0.02, col="excess_pct")),
+                     **{mo.replace("lstm_", ""): dict(z5={f"h{h}": cq("z5", h, model=mo) for h in (1, 3, 24)}, dc5={f"h{h}": cq("dev5_clamp", h, model=mo) for h in (1, 3, 24)})
+                        for mo in ("lstm_feat", "naive") if mo in set(cp.model)})
+    # block bootstrap over campaign starts (main seed; 8 starts = 24 hours per block)
+    st = pd.read_csv(f"{CP}/starts.csv.gz")
+    def boot(defn, H, eps=E3, m=0.02, B=2000, block=8):
+        x = st[(st.defence == defn) & (st.H == H) & np.isclose(st.eps, eps) & np.isclose(st.margin, m)].sort_values("start").success.to_numpy()
+        idx = O.block_bootstrap_idx(len(x), block, B, 0)
+        v = 100 * x[idx].mean(axis=1)
+        return dict(est=float(100 * x.mean()), lo=float(np.percentile(v, 2.5)), hi=float(np.percentile(v, 97.5)))
+    N["camp"]["boot_dc5_h3"] = boot("dev5_clamp", 3); N["camp"]["boot_z5_h3"] = boot("z5", 3); N["camp"]["boot_zdc5_h3"] = boot("z5+dev5_clamp", 3)
+    # at eps equal to the margin the last-price oracle cannot be pushed below the liquidation price (rounding), the LSTMs can
+    N["camp"]["eq2"] = dict(lstm_dc5_h3=cq("dev5_clamp", 3, 0.02), naive_none_h24=cq("none", 24, 0.02, model="naive"), naive_dc5_h3=cq("dev5_clamp", 3, 0.02, model="naive"))
+    assert N["camp"]["eq2"]["naive_none_h24"] == 0.0
+    # the deviation check only delays: a single update is stopped, a campaign is not
+    assert N["camp"]["dc5"]["h1"] < 5 and N["camp"]["dc5"]["h3"] > 75 and N["camp"]["dc5"]["h24"] > 95
+    assert N["camp"]["hold"]["held"] > 30   # reject-and-hold locks up under genuine trends
+    lab = {"none": "No defence", "z5": "Input filter, 5% threshold", "z1": "Input filter, 1% threshold", "dc5": "Rate limit, d at 5% rejection",
+           "dc1": "Rate limit, d at 1% rejection", "zdc5": "Filter (5%) and rate limit (5%)", "dh5": "Deviation check with reject-and-hold (5%)"}
+    base_key = {"none": "none", "z5": "z5", "z1": "z1", "dc5": "dev5_clamp", "dc1": "dev1_clamp", "zdc5": "z5+dev5_clamp", "dh5": "dev5_hold"}
+    rows = [[lab[k]] + [f1(N["camp"][k][f"h{h}"]) for h in (1, 2, 3, 6, 24)] + [f1(N["camp"]["base24"][base_key[k]])] for k in lab]
+    N["t5"] = dict(head=["Defence", "1 h", "2 h", "3 h", "6 h", "24 h", "No attack, 24 h"], rows=rows)
+
 N["app"] = app
+
+# ---------------------------------------------------------------- the paper's tables as CSV
+TB = f"{R}/tables"; os.makedirs(TB, exist_ok=True)
+for key, name in (("t1", "table1_forecast_accuracy"), ("t2", "table2_attack_success"), ("t4", "table3_deviation_check"), ("t5", "table4_campaigns")):
+    if key in N:
+        pd.DataFrame(N[key]["rows"], columns=N[key]["head"]).to_csv(f"{TB}/{name}.csv", index=False)
 
 O.write_json(N, args.out, indent=1)
 print(json.dumps({k: N[k] for k in ("k", "paired", "fb", "dev", "an_asr", "below", "crit", "checks", "max_stale", "ben5", "n15")}, indent=1, default=float))

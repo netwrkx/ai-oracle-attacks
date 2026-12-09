@@ -1,0 +1,56 @@
+{
+ "stride": 3,
+ "grid": 101,
+ "horizons": [
+  1,
+  2,
+  3,
+  6,
+  12,
+  24
+ ],
+ "eps": [
+  0.01,
+  0.02,
+  0.03,
+  0.04,
+  0.06,
+  0.11
+ ],
+ "margins": [
+  0.01,
+  0.02,
+  0.03,
+  0.05,
+  0.1
+ ],
+ "n_starts": 480,
+ "defences": [
+  "none",
+  "z5",
+  "z1",
+  "dev5_hold",
+  "dev1_hold",
+  "dev5_clamp",
+  "dev1_clamp",
+  "z5+dev5_hold",
+  "z5+dev5_clamp"
+ ],
+ "models": [
+  "lstm_price",
+  "lstm_feat",
+  "naive"
+ ],
+ "lstm_price_seeds": [
+  42,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ]
+}

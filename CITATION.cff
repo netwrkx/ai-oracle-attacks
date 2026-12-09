@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Defending machine-learning price oracles that do not beat the last price: code, data hashes and results"
+type: software
+authors:
+  - given-names: Samson
+    family-names: Adebowale
+    affiliation: Southern Federal University
+  - given-names: Faezeh Sadat
+    family-names: Sajadi
+    affiliation: Southern Federal University
+repository-code: "https://github.com/netwrkx/ai-oracle-attacks"
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-09"
+keywords:
+  - blockchain oracle
+  - adversarial machine learning
+  - decentralized finance
+  - anomaly detection

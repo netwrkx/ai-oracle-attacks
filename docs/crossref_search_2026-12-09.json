@@ -1,0 +1,1716 @@
+{
+ "date": "2026-12-09",
+ "source": "Crossref REST API, query.bibliographic, from 2017, sorted by relevance, first 40 records screened by title",
+ "queries": {
+  "C1": {
+   "query": "adversarial attack machine learning price oracle blockchain",
+   "records": [
+    {
+     "doi": "10.2139/ssrn.6696178",
+     "title": "Adversarial Machine Learning: Attack Vectors, Defences, and Robustness",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_8",
+     "title": "Correction to: Adversarial Machine Learning Attack Surfaces, Defence Mechanisms, Learning Theories in Artificial Intelligence",
+     "year": 2023,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1017/9781107338548.005",
+     "title": "Availability Attack Case Study: SpamBayes",
+     "year": 2019,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_3",
+     "title": "Adversarial Attack Surfaces",
+     "year": 2022,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1017/9781107338548.006",
+     "title": "Integrity Attack Case Study: PCA Detector",
+     "year": 2019,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_1",
+     "title": "Adversarial Machine Learning",
+     "year": 2022,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.22541/au.174129466.68069170/v1",
+     "title": "Adversarial AI in Cybersecurity: How Machine Learning Can Both Attack and Defend Digital Systems",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/978-3-658-40442-0_9",
+     "title": "Generative Adversarial Nets",
+     "year": 2023,
+     "venue": "Machine Learning under Malware Attack",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.24963/ijcai.2019/925",
+     "title": "Adversarial Machine Learning with Double Oracle",
+     "year": 2019,
+     "venue": "Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.6278899",
+     "title": "Adversarial Machine Learning on Automotive Attack Surfaces: Threats, Intrusion Detection, and Zero-Knowledge Defenses",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_2",
+     "title": "Adversarial Deep Learning",
+     "year": 2022,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1002/9781394460571.ch8",
+     "title": "Adversarial Machine Learning",
+     "year": 2026,
+     "venue": "Adversarial Symbiosis in Cybersecurity",
+     "type": "other"
+    },
+    {
+     "doi": "10.1007/978-3-031-99447-0_5",
+     "title": "Biometric Template-Based Reconstruction Attack in Machine Learning",
+     "year": 2026,
+     "venue": "Adversarial Example Detection and Mitigation Using Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_4",
+     "title": "Game Theoretical Adversarial Deep Learning",
+     "year": 2022,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.2139/ssrn.4255820",
+     "title": "Fooling Machine Learning Models: A Novel Out-of-Distribution Attack Through Generative Adversarial Networks",
+     "year": 2022,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_5",
+     "title": "Adversarial Defense Mechanisms for Supervised Learning",
+     "year": 2022,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1016/b978-0-44-329032-9.00008-7",
+     "title": "Adversarial machine learning techniques for the industrial IoT paradigm",
+     "year": 2025,
+     "venue": "Advanced Machine Learning for Cyber-Attack Detection in IoT Networks",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.5220/0013525500004619",
+     "title": "Analyzing Blockchain Consensus Mechanisms for Double-Spending Attack Prevention",
+     "year": 2024,
+     "venue": "Proceedings of the 2nd International Conference on Data Analysis and Machine Learning",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_7",
+     "title": "Adversarial Perturbation for Privacy Preservation",
+     "year": 2022,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1017/9781107338548.009",
+     "title": "Adversarial Machine Learning Challenges",
+     "year": 2019,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1109/blockchain.2019.00011",
+     "title": "Cascading Machine Learning to Attack Bitcoin Anonymity",
+     "year": 2019,
+     "venue": "2019 IEEE International Conference on Blockchain (Blockchain)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4",
+     "title": "Adversarial Machine Learning",
+     "year": 2023,
+     "venue": "",
+     "type": "book"
+    },
+    {
+     "doi": "10.1002/9781394402069.ch8",
+     "title": "The Generative\n                    <scp>AI</scp>\n                    Attack Surface",
+     "year": 2026,
+     "venue": "Adversarial Machine Learning",
+     "type": "other"
+    },
+    {
+     "doi": "10.1007/s12046-024-02582-0",
+     "title": "Detection of adversarial phishing attack using machine learning techniques",
+     "year": 2024,
+     "venue": "Sādhanā",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/icmlc63072.2024.10935037",
+     "title": "Deep Generative Models as an Adversarial Attack Strategy for Tabular Machine Learning",
+     "year": 2024,
+     "venue": "2024 International Conference on Machine Learning and Cybernetics (ICMLC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/iscs61804.2024.10581129",
+     "title": "Adversarial Machine Learning for Blockchain Security",
+     "year": 2024,
+     "venue": "2024 International Conference on Intelligent Systems for Cybersecurity (ISCS)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1007/978-3-030-99772-4_6",
+     "title": "Physical World Adversarial Attacks on Images and Texts",
+     "year": 2022,
+     "venue": "Adversarial Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.2139/ssrn.4094651",
+     "title": "Design and Analysis of a Feed Forward- Binary Neural Network with Adversarial Attack Against Machine Learning Based 4:2 Compressor",
+     "year": 2022,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.6309060",
+     "title": "Structural Health Monitoring with Machine Learning: A Systematic Literature Review and Adversarial Attack Taxonomy",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1051/itmconf/20224701005",
+     "title": "Adversarial attack application analytics in machine learning",
+     "year": 2022,
+     "venue": "ITM Web of Conferences",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.35940/ijitee.f1088.0486s419",
+     "title": "Adversarial Attack on Machine Learning Models",
+     "year": 2019,
+     "venue": "International Journal of Innovative Technology and Exploring Engineering",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1002/9781394402069.ch2",
+     "title": "Anatomy of AI Systems and Their Attack Surfaces",
+     "year": 2026,
+     "venue": "Adversarial Machine Learning",
+     "type": "other"
+    },
+    {
+     "doi": "10.1109/icmla58977.2023.00099",
+     "title": "Gray-box Adversarial Attack of Deep Reinforcement Learning-based Trading Agents<sup>*</sup>",
+     "year": 2023,
+     "venue": "2023 International Conference on Machine Learning and Applications (ICMLA)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.3389/fbloc.2026.1942124",
+     "title": "Oracle integrity under predatory attack: a calibrated jump-diffusion model with public-data evidence and a positivity-preserving numerical scheme",
+     "year": 2026,
+     "venue": "Frontiers in Blockchain",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/cac51589.2020.9326714",
+     "title": "Improved Adversarial Attack against Black-box Machine Learning Models",
+     "year": 2020,
+     "venue": "2020 Chinese Automation Congress (CAC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1117/12.2518970",
+     "title": "Deep adversarial attack on target detection systems",
+     "year": 2019,
+     "venue": "Artificial Intelligence and Machine Learning for Multi-Domain Operations Applications",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1145/3526241.3530377",
+     "title": "An Oracle-Less Machine-Learning Attack against Lookup-Table-based Logic Locking",
+     "year": 2022,
+     "venue": "Proceedings of the Great Lakes Symposium on VLSI 2022",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1002/9781394347124.ch19",
+     "title": "Deep Learning‐Based Adversarial Attack Detection for Cloud‐IoT Systems",
+     "year": 2026,
+     "venue": "Tiny Machine Learning",
+     "type": "other"
+    },
+    {
+     "doi": "10.1201/9781003187158-21",
+     "title": "Attack on Fraud Detection Systems in Online Banking Using Generative Adversarial Networks",
+     "year": 2023,
+     "venue": "AI, Machine Learning and Deep Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1145/3486679",
+     "title": "Adversarial Attack Protection Scalar Multiplication for WSNs Resistance Machine-Learning Side-channel Attack",
+     "year": 2022,
+     "venue": "ACM Transactions on Sensor Networks",
+     "type": "journal-article"
+    }
+   ]
+  },
+  "C2": {
+   "query": "adversarial attack cryptocurrency price prediction LSTM",
+   "records": [
+    {
+     "doi": "10.17015/aas.2024.242.34",
+     "title": "CRYPTOCURRENCY PRICE PREDICTION USING LSTM",
+     "year": 2024,
+     "venue": "Alatoo Academic Studies",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.3390/ai2040030",
+     "title": "A Novel Cryptocurrency Price Prediction Model Using GRU, LSTM and bi-LSTM Machine Learning Algorithms",
+     "year": 2021,
+     "venue": "AI",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.56726/irjmets42248",
+     "title": "Cryptocurrency Price Prediction Using LSTM, ARIMA, and Linear Regression",
+     "year": 2023,
+     "venue": "International Research Journal of Modernization in Engineering Technology and Science",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/isetc56213.2022.10010329",
+     "title": "Cryptocurrency Price Prediction Using LSTM and GRU Networks",
+     "year": 2022,
+     "venue": "2022 International Symposium on Electronics and Telecommunications (ISETC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.54691/bcpbm.v38i.4313",
+     "title": "Cryptocurrency Price Prediction Based on ARIMA, Random Forest and LSTM Algorithm",
+     "year": 2023,
+     "venue": "BCP Business &amp; Management",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.13052/rp-9788770040723.130",
+     "title": "Cryptocurrency Price Prediction Using LSTM Neural Networks",
+     "year": 2023,
+     "venue": "Recent Trends in Data Science and its Applications",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.54097/hset.v39i.6639",
+     "title": "Price Prediction of Cryptocurrency based on LSTM Model: Evidence from Ethereum",
+     "year": 2023,
+     "venue": "Highlights in Science, Engineering and Technology",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/icicnis64247.2024.10823223",
+     "title": "Hybrid Model for Cryptocurrency Price Prediction using LSTM, Bidirectional LSTM, and XGBoost",
+     "year": 2024,
+     "venue": "2024 International Conference on IoT Based Control Networks and Intelligent Systems (ICICNIS)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.55041/isjem05889",
+     "title": "Real-Time Cryptocurrency Price Prediction using ARIMA and LSTM Models",
+     "year": 2026,
+     "venue": "International Scientific Journal of Engineering &amp; Management",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/access.2025.3643861",
+     "title": "Cryptocurrency Price Prediction Using LSTM and FEDformer Enhanced by Sentiment Analysis",
+     "year": 2025,
+     "venue": "IEEE Access",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.47065/bits.v7i1.7353",
+     "title": "Performance Evaluation of Deep Learning Models for Cryptocurrency Price Prediction using LSTM, GRU, and Bi-LSTM",
+     "year": 2025,
+     "venue": "Building of Informatics, Technology and Science (BITS)",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.71097/ijsat.v16.i2.3828",
+     "title": "Enhancing Financial Market Prediction: A Comparative Analysis of RNN and LSTM Models for Cryptocurrency Price Forecasting",
+     "year": 2025,
+     "venue": "International Journal on Science and Technology",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/iccces62661.2026.11437107",
+     "title": "Cryptocurrency Price Prediction using Hybridized CNN-LSTM Model",
+     "year": 2026,
+     "venue": "2026 5th International Conference on Communication, Computing and Electronics Systems (ICCCES)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/icsadl61749.2024.00056",
+     "title": "Cryptocurrency Price Prediction using LSTM with Self Attention",
+     "year": 2024,
+     "venue": "2024 3rd International Conference on Sentiment Analysis and Deep Learning (ICSADL)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.21203/rs.3.rs-3982656/v1",
+     "title": "Cryptocurrency Price Prediction: A Comparative Sentiment Analysis Approach Using SVM, CNN-LSTM, and Pysentimento during Times of Crisis",
+     "year": 2024,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1109/ist64061.2024.10843571",
+     "title": "Cryptocurrency volatility prediction based on price, return and volatility cross-correlation using LSTM",
+     "year": 2024,
+     "venue": "2024 11th International Symposium on Telecommunications (IST)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.31224/osf.io/g5a28",
+     "title": "Cryptocurrency Price Estimation Using Hyperparameterized Oscillatory Activation Functions in LSTM Networks",
+     "year": 2022,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1109/asiancon62057.2024.10837938",
+     "title": "Stock and Cryptocurrency Price Prediction using SVM and LSTM Algorithm",
+     "year": 2024,
+     "venue": "2024 4th Asian Conference on Innovation in Technology (ASIANCON)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/icamimia60881.2023.10427973",
+     "title": "Cryptocurrency Price Movement Prediction Using the Hybrid SARIMAX-LSTM Method",
+     "year": 2023,
+     "venue": "2023 International Conference on Advanced Mechatronics, Intelligent Manufacture and Industrial Automation (ICAMIMIA)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.3694404",
+     "title": "Risk Aversion and Cryptocurrency Price Prediction",
+     "year": 2020,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.17513/vaael.4251",
+     "title": "CRYPTOCURRENCY PRICE PREDICTION USING  MACHINE LEARNING TECHNOLOGIES: LSTM VS KAN",
+     "year": 2025,
+     "venue": "Вестник Алтайской академии экономики и права",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.5220/0012315100003636",
+     "title": "Cryptocurrency Analysis: Price Prediction of Cryptocurrency Using User Sentiments and Quantitative Data",
+     "year": 2024,
+     "venue": "Proceedings of the 16th International Conference on Agents and Artificial Intelligence",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/icaaic56838.2023.10141048",
+     "title": "Cryptocurrency Price Prediction using LSTM and Recurrent Neural Networks",
+     "year": 2023,
+     "venue": "2023 2nd International Conference on Applied Artificial Intelligence and Computing (ICAAIC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/icdsca59871.2023.10393319",
+     "title": "Cryptocurrency Price Prediction with LSTM and Transformer Models Leveraging Momentum and Volatility Technical Indicators",
+     "year": 2023,
+     "venue": "2023 IEEE 3rd International Conference on Data Science and Computer Application (ICDSCA)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/icmsci62561.2025.10894339",
+     "title": "Cryptocurrency Price Analysis and Prediction Using LSTM",
+     "year": 2025,
+     "venue": "2025 International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.54254/2754-1169/87/20240911",
+     "title": "Price Prediction of the Cryptocurrency from Niche Market Based on Random Forest, LSTM and XGBoost",
+     "year": 2024,
+     "venue": "Advances in Economics, Management and Political Sciences",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1117/12.3110970",
+     "title": "A study on cryptocurrency price prediction based on multivariate LSTM and Google Trends sentiment indicators",
+     "year": 2026,
+     "venue": "Second International Conference on Artificial Intelligence, Deep Learning, and Neural Networks (AIDLNN 2025)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.21511/imfi.23(2).2026.05",
+     "title": "Enhancing cryptocurrency price forecasting: Performance evaluation of baseline versus Bayesian-optimized LSTM models",
+     "year": 2026,
+     "venue": "Investment Management and Financial Innovations",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.5220/0012982600004601",
+     "title": "Stock Price Prediction Based on CNN, LSTM and CNN- LSTM Model",
+     "year": 2024,
+     "venue": "Proceedings of the 1st International Conference on Innovations in Applied Mathematics, Physics and Astronomy",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.54254/2754-1169/2026.bj31559",
+     "title": "Cryptocurrency Price Prediction Based on a Hybrid STL-LSTM Model: Quantifying the Value of Decomposition Denoising",
+     "year": 2026,
+     "venue": "Advances in Economics, Management and Political Sciences",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/icaiqsa67794.2025.11440529",
+     "title": "Enhancing Cryptocurrency Price Prediction Using Hybrid LSTM-Attention Mechanism and Reinforcement Learning for Trading Optimization",
+     "year": 2025,
+     "venue": "2025 International Conference on Artificial Intelligence and Quantum Computation-Based Sensor Application (ICAIQSA)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.47233/jteksis.v6i4.1645",
+     "title": "Short-Term Cryptocurrency Price Prediction Using Bi-LSTM Method with Interactive Web",
+     "year": 2024,
+     "venue": "Jurnal Teknologi  Dan Sistem Informasi Bisnis",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.5220/0013269800004568",
+     "title": "Cryptocurrency Price Prediction Based on CNN-BiLSTM-AM Model",
+     "year": 2024,
+     "venue": "Proceedings of the 1st International Conference on E-commerce and Artificial Intelligence",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1016/j.dss.2023.113955",
+     "title": "LSTM-ReGAT: A network-centric approach for cryptocurrency price trend prediction",
+     "year": 2023,
+     "venue": "Decision Support Systems",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.33707/akuiibfd.1740987",
+     "title": "Short-Term Price Prediction in Cryptocurrency Ecosystems Using a Hybrid CNN–LSTM Model",
+     "year": 2026,
+     "venue": "Afyon Kocatepe Üniversitesi İktisadi ve İdari Bilimler Fakültesi Dergisi",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.3934/era.2023330",
+     "title": "&lt;i&gt;F-LSTM&lt;/i&gt;: Federated learning-based LSTM framework for cryptocurrency price prediction",
+     "year": 2023,
+     "venue": "Electronic Research Archive",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1201/9781042015863-68",
+     "title": "Cryptocurrency Price Prediction Using Bi-LSTM and GRU",
+     "year": 2026,
+     "venue": "Computing, Communication, and Sustainable Energy Technologies",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.30630/joiv.7.3-2.2344",
+     "title": "Evaluation of Cryptocurrency Price Prediction Using LSTM and CNNs Models",
+     "year": 2023,
+     "venue": "JOIV : International Journal on Informatics Visualization",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/iccccm61016.2024.11039812",
+     "title": "Cryptocurrency Price Prediction using Optimised LSTM with GRU (Gated Recurrent Unit)",
+     "year": 2024,
+     "venue": "2024 International Conference on Control, Computing, Communication and Materials (ICCCCM)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/ri2c71581.2026.11763238",
+     "title": "A Hybrid Kernel-LSTM Framework for Multi-Horizon Cryptocurrency Price Prediction",
+     "year": 2026,
+     "venue": "2026 Research, Invention, and Innovation Congress: Innovative Electricals and Electronics (RI2C)",
+     "type": "proceedings-article"
+    }
+   ]
+  },
+  "C3": {
+   "query": "price oracle manipulation detection machine learning decentralized finance",
+   "records": [
+    {
+     "doi": "10.1109/sp54263.2024.00257",
+     "title": "POMABuster: Detecting Price Oracle Manipulation Attacks in Decentralized Finance",
+     "year": 2024,
+     "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.3389/fbloc.2026.1903202",
+     "title": "TOAD-ML: a trust-aware framework for validating oracle price feeds and detecting manipulation in decentralized finance",
+     "year": 2026,
+     "venue": "Frontiers in Blockchain",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.21275/sr24806045521",
+     "title": "Machine Learning-Enhanced Decentralized Finance (DeFi)",
+     "year": 2024,
+     "venue": "International Journal of Science and Research (IJSR)",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.6087766",
+     "title": "Algorithmic Predatory Equilibrium: Multi-Agent Reinforcement Learning and Market Manipulation in Decentralized Finance",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.6954998",
+     "title": "Information-Theoretic Limits of Settlement Verification in Oracle-Based Decentralized Finance",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.6874201",
+     "title": "Price as Truth: Market Prices, Oracle Governance, and the Limits of Decentralized Dispute Resolution",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1016/j.frl.2025.107660",
+     "title": "Macro-founded machine learning models for power market price trend detection",
+     "year": 2025,
+     "venue": "Finance Research Letters",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.20944/preprints202107.0231.v1",
+     "title": "The Blockchain Oracle Problem in Decentralized Finance - A Multivocal Approach",
+     "year": 2021,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1080/1350486x.2020.1859943",
+     "title": "Sequential Hypothesis Testing in Machine Learning, and Crude Oil Price Jump Size Detection",
+     "year": 2020,
+     "venue": "Applied Mathematical Finance",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.7337078",
+     "title": "Decentralized Oracle-Embedded Parametric Catastrophe Bonds: Structural Innovation, Risk Engineering, and Regulatory Architecture in Climate Finance",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.4370843",
+     "title": "Comparing Price Manipulation Attacks Across Layer 1 and Layer 2 Decentralized Exchange Platforms",
+     "year": 2023,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1145/3817054",
+     "title": "DeFiTrace: Event-Enriched Detection of Price Oracle Manipulation Across DeFi Transactions",
+     "year": 2026,
+     "venue": "ACM Transactions on Privacy and Security",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1007/978-1-4842-8170-3_6",
+     "title": "Oracle Machine Learning REST Services",
+     "year": 2022,
+     "venue": "Extending Oracle Application Express with Oracle Cloud Features",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-1-4842-8170-3_8",
+     "title": "Anomaly Detection",
+     "year": 2022,
+     "venue": "Extending Oracle Application Express with Oracle Cloud Features",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-1-4842-8170-3_5",
+     "title": "Oracle Machine Learning in Autonomous Database",
+     "year": 2022,
+     "venue": "Extending Oracle Application Express with Oracle Cloud Features",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.3390/app11167572",
+     "title": "The Blockchain Oracle Problem in Decentralized Finance—A Multivocal Approach",
+     "year": 2021,
+     "venue": "Applied Sciences",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1007/978-1-4842-7032-5_2",
+     "title": "Oracle and Machine Learning",
+     "year": 2021,
+     "venue": "Machine Learning for Oracle Database Professionals",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.7566/jpscp.47.013005",
+     "title": "Privacy-Preserving Decentralized Finance via Zero-Knowledge Machine Learning",
+     "year": 2026,
+     "venue": "Proceedings of Blockchain Kaigi 2025 (BCK25)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1007/978-1-4842-7032-5_3",
+     "title": "Oracle Machine Learning for SQL",
+     "year": 2021,
+     "venue": "Machine Learning for Oracle Database Professionals",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.63282/3050-9262.ijaidsml-v3i1p109",
+     "title": "Anomaly Detection in Expense Management using Oracle AI Services",
+     "year": 2022,
+     "venue": "International Journal of Artificial Intelligence, Data Science, and Machine Learning",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1007/978-1-4842-7032-5_4",
+     "title": "Oracle Autonomous Database for Machine Learning",
+     "year": 2021,
+     "venue": "Machine Learning for Oracle Database Professionals",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-1-4842-7032-5_9",
+     "title": "ML Deployment Pipeline Using Oracle Machine Learning",
+     "year": 2021,
+     "venue": "Machine Learning for Oracle Database Professionals",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-1-4842-7032-5_5",
+     "title": "Running Oracle Machine Learning with Autonomous Database",
+     "year": 2021,
+     "venue": "Machine Learning for Oracle Database Professionals",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.2139/ssrn.5116845",
+     "title": "Macro-Founded Machine Learning Models for Power Market Price Trend Detection",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.4018/979-8-3693-1038-0.ch018",
+     "title": "Using Machine Learning and Deep Learning Methods in Predicting the Islamic Index Price",
+     "year": 2023,
+     "venue": "Advances in Finance, Accounting, and Economics",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-1-4842-7032-5_10",
+     "title": "Building Reproducible ML Pipelines Using Oracle Machine Learning",
+     "year": 2021,
+     "venue": "Machine Learning for Oracle Database Professionals",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1145/3733815.3764042",
+     "title": "Real-Time Machine Learning Detection of Telegram-Based Pump-and-Dump Schemes",
+     "year": 2025,
+     "venue": "Proceedings of the 2025 Workshop on Decentralized Finance and Security",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.71443/9788197933608-13",
+     "title": "Federated Learning for Secure and Decentralized Anomaly Detection Across Networked Systems",
+     "year": 2025,
+     "venue": "Hybrid Machine Learning Techniques for Data Encryption, Anomaly Detection, and Zero-Day Attack Prevention",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/s10791-026-09986-y",
+     "title": "Robust federated learning through decentralized adaptive oracle consensus",
+     "year": 2026,
+     "venue": "Discover Computing",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.64643/ijirtv12i8-191562-459",
+     "title": "Decentralized Fraud Detection Using Blockchain and Adaptive Machine Learning",
+     "year": 2026,
+     "venue": "International Journal of Innovative Research in Technology",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1007/978-1-4842-3255-2_4",
+     "title": "Machine Learning with OBIEE",
+     "year": 2017,
+     "venue": "Oracle Business Intelligence with Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.21275/ms2112142544",
+     "title": "Big Data Analytics in Fraud Detection: Machine Learning Applications in the Finance Sector",
+     "year": 2021,
+     "venue": "International Journal of Science and Research (IJSR)",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1007/978-981-10-3966-9_16",
+     "title": "Stock Price Manipulation Detection Based on Machine Learning Technology: Evidence in China",
+     "year": 2017,
+     "venue": "Communications in Computer and Information Science",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.2139/ssrn.5216811",
+     "title": "Leveraging Machine Learning for Predictive Budgeting and Anomaly Detection in Personal Finance",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.4018/979-8-2600-5116-0.ch012",
+     "title": "Cyber Threats in Decentralized Finance (DeFi)",
+     "year": 2026,
+     "venue": "Advances in Computational Intelligence and Robotics",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.4324/9781003145714-2",
+     "title": "Universal features of price formation in financial markets: perspectives from deep learning",
+     "year": 2021,
+     "venue": "Machine Learning and AI in Finance",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-1-4842-3255-2_6",
+     "title": "Implementing Machine Learning in OBIEE 12c",
+     "year": 2017,
+     "venue": "Oracle Business Intelligence with Machine Learning",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.3390/jrfm19020126",
+     "title": "Predictive Valuation of Non-Fungible Tokens (NFTs): Machine Learning Models in Decentralized Finance",
+     "year": 2026,
+     "venue": "Journal of Risk and Financial Management",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/icicml57342.2022.10009736",
+     "title": "Oracle Bone Inscriptions Detection Based On Standard Evaluation Metric",
+     "year": 2022,
+     "venue": "2022 International Conference on Image Processing, Computer Vision and Machine Learning (ICICML)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.5884883",
+     "title": "A Unified Framework for Machine Learning in Finance: Price Prediction, Strategic Investment Enhancement, and Data-Driven Financial Operations",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    }
+   ]
+  },
+  "C4": {
+   "query": "adaptive attack anomaly detection time series forecasting finance",
+   "records": [
+    {
+     "doi": "10.21275/sr24213014030",
+     "title": "Anomaly Detection Techniques in Time Series Forecasting: Identifying Outliers",
+     "year": 2020,
+     "venue": "International Journal of Science and Research (IJSR)",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.5220/0011981700003482",
+     "title": "RePAD2: Real-Time Lightweight Adaptive Anomaly Detection for Open-Ended Time Series",
+     "year": 2023,
+     "venue": "Proceedings of the 8th International Conference on Internet of Things, Big Data and Security",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.5220/0011683000003393",
+     "title": "A Review of AutoML Software Tools for Time Series Forecasting and Anomaly Detection",
+     "year": 2023,
+     "venue": "Proceedings of the 15th International Conference on Agents and Artificial Intelligence",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.4482215",
+     "title": "Quartile-Based Seasonality Decomposition for Time Series Forecasting and Anomaly Detection",
+     "year": 2023,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.5220/0012082900003538",
+     "title": "Impact of Deep Learning Libraries on Online Adaptive Lightweight Time Series Anomaly Detection",
+     "year": 2023,
+     "venue": "Proceedings of the 18th International Conference on Software Technologies",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.36948/ijfmr.2026.v08i03.76786",
+     "title": "SmartFinance: An Intelligent Personal Finance Framework Using Explainable Anomaly Detection, Time-Series Forecasting, and Goal-Contextual Advisory",
+     "year": 2026,
+     "venue": "International Journal For Multidisciplinary Research",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.5220/0013242700003890",
+     "title": "RePAD3: Advanced Lightweight Adaptive Anomaly Detection for Univariate Time Series of Any Pattern",
+     "year": 2025,
+     "venue": "Proceedings of the 17th International Conference on Agents and Artificial Intelligence",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/aero66936.2026.11519810",
+     "title": "Correlation-Informed Time-Series Forecasting and Anomaly Detection",
+     "year": 2026,
+     "venue": "2026 IEEE Aerospace Conference",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.3390/engproc2022018023",
+     "title": "Autoencoders for Anomaly Detection in an Industrial Multivariate Time Series Dataset",
+     "year": 2022,
+     "venue": "The 8th International Conference on Time Series and Forecasting",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/pesgm52009.2025.11225734",
+     "title": "Conformal Time Series Forecasting with Uncertainty Quantification for Anomaly Detection",
+     "year": 2025,
+     "venue": "2025 IEEE Power &amp;amp; Energy Society General Meeting (PESGM)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1016/j.compchemeng.2023.108560",
+     "title": "Time series forecasting and anomaly detection using deep learning",
+     "year": 2024,
+     "venue": "Computers &amp; Chemical Engineering",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.71443/9788197933608-05",
+     "title": "Adaptive Machine Learning Algorithms for Real-Time Detection of Zero-Day Vulnerabilities",
+     "year": 2025,
+     "venue": "Hybrid Machine Learning Techniques for Data Encryption, Anomaly Detection, and Zero-Day Attack Prevention",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.2139/ssrn.7364251",
+     "title": "Cycle-adaptive digital twin for early-life lithium-ion battery temperature forecasting and anomaly detection",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1109/bigdata66926.2025.11402523",
+     "title": "MAD: Multimodal Framework for Adaptive Time-Series Anomaly Detection",
+     "year": 2025,
+     "venue": "2025 IEEE International Conference on Big Data (BigData)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.56726/irjmets74120",
+     "title": "An Adaptive Time Series Anomaly Detection Algorithm for Alerting and Monitoring",
+     "year": 2026,
+     "venue": "INTERNATIONAL RESEARCH JOURNAL OF MODERNIZATION IN ENGINEERING TECHNOLOGY AND SCIENCE",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1038/s41598-026-75213-9",
+     "title": "GLTF-FEDformer: an adaptive time-frequency fusion method for multivariate time series anomaly detection enhanced by prediction error embedding",
+     "year": 2026,
+     "venue": "Scientific Reports",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/access.2022.3164439",
+     "title": "An Adaptive Framework for Anomaly Detection in Time-Series Audio-Visual Data",
+     "year": 2022,
+     "venue": "IEEE Access",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1016/j.knosys.2024.111912",
+     "title": "AFMF: Time series anomaly detection framework with modified forecasting",
+     "year": 2024,
+     "venue": "Knowledge-Based Systems",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1007/s11227-025-07040-0",
+     "title": "An efficient mechanism for time series forecasting and anomaly detection using explainable artificial intelligence",
+     "year": 2025,
+     "venue": "The Journal of Supercomputing",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1038/s41597-025-04603-x",
+     "title": "CESNET-TimeSeries24: Time Series Dataset for Network Traffic Anomaly Detection and Forecasting",
+     "year": 2025,
+     "venue": "Scientific Data",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.7502118",
+     "title": "Adaptive Ensemble Deep Learning Framework for Network Anomaly and Zero-Day Attack Detection&amp;nbsp;",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1016/j.ipm.2023.103383",
+     "title": "Adaptive Multivariate Time-Series Anomaly Detection",
+     "year": 2023,
+     "venue": "Information Processing &amp; Management",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.5210527",
+     "title": "Mixer-Transformer: Adaptive Anomaly Detection with Multivariate Time Series",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/s10489-024-05856-6",
+     "title": "Unsupervised anomaly detection and imputation in noisy time series data for enhancing load forecasting",
+     "year": 2024,
+     "venue": "Applied Intelligence",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/icatc64549.2024.11025371",
+     "title": "Leveraging Ensemble Model for Robust Time Series Forecasting and Anomaly Detection",
+     "year": 2024,
+     "venue": "2024 International Conference on Advances in Technology and Computing (ICATC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.31224/6719",
+     "title": "Interpretable Time-Series Anomaly Detection using Micro-β VAEs",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1017/9781009396271.013",
+     "title": "Forecasting",
+     "year": 2024,
+     "venue": "Time Series for Economics and Finance",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1109/ijcnn69854.2026.11728411",
+     "title": "BARTEC: Replay-based Adaptive Routing for Time Series Continual Anomaly Detection",
+     "year": 2026,
+     "venue": "2026 International Joint Conference on Neural Networks (IJCNN)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/access.2026.3729618",
+     "title": "Adaptive Spatio-Temporal Fusion via Mutual Information Priors for Multivariate Time-Series Anomaly Detection",
+     "year": 2026,
+     "venue": "IEEE Access",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.3390/engproc2023039096",
+     "title": "Sensor Virtualization for Anomaly Detection of Turbo-Machinery Sensors—An Industrial Application",
+     "year": 2023,
+     "venue": "The 9th International Conference on Time Series and Forecasting",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1137/1.9781611975321.59",
+     "title": "Sparse Decomposition for Time Series Forecasting and Anomaly Detection",
+     "year": 2018,
+     "venue": "Proceedings of the 2018 SIAM International Conference on Data Mining",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1109/comsnets53615.2022.9668359",
+     "title": "Frequency-aware Time Series Forecasting, Anomaly Detection, Classification and Granger Causality",
+     "year": 2022,
+     "venue": "2022 14th International Conference on COMmunication Systems &amp; NETworkS (COMSNETS)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1117/12.3036550",
+     "title": "Local adversarial attack of time series forecasting based on mutual information",
+     "year": 2024,
+     "venue": "Third International Conference on Machine Vision, Automatic Identification, and Detection (MVAID 2024)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/tbdata.2026.3695421",
+     "title": "ADAD: Multivariate Time Series Anomaly Detection via Adaptive Series Decomposition",
+     "year": 2026,
+     "venue": "IEEE Transactions on Big Data",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1145/3772673.3772696",
+     "title": "Multi-Scale Adaptive Attention for Time Series Anomaly Detection",
+     "year": 2025,
+     "venue": "Proceedings of the 2025 7th Asia Conference on Machine Learning and Computing",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.6528706",
+     "title": "NPP–GTAD: Knowledge-Guided Graph Construction and Attack Scenario-Driven Time-Series Anomaly Detection for Nuclear Power Plants",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1016/j.asoc.2025.113298",
+     "title": "Time series anomaly detection via temporal relationship graphs and adaptive smoothing",
+     "year": 2025,
+     "venue": "Applied Soft Computing",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/icoco67189.2025.11334136",
+     "title": "ADformer: Dictionary-Guided Transformer with Adaptive Theory for Multivariate Time Series Anomaly Detection",
+     "year": 2025,
+     "venue": "2025 IEEE International Conference on Computing (ICOCO)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.56028/aetr.17.1.896.2026",
+     "title": "Unsupervised Industrial Time-Series Anomaly Detection by Fusing Raw–Differential Dual Views with Adaptive Thresholding",
+     "year": 2026,
+     "venue": "Advances in Engineering Technology Research",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/compsac51774.2021.00056",
+     "title": "SALAD: Self-Adaptive Lightweight Anomaly Detection for Real-time Recurrent Time Series",
+     "year": 2021,
+     "venue": "2021 IEEE 45th Annual Computers, Software, and Applications Conference (COMPSAC)",
+     "type": "proceedings-article"
+    }
+   ]
+  },
+  "C5": {
+   "query": "oracle liquidation lending protocol price manipulation",
+   "records": [
+    {
+     "doi": "10.1109/icbc64466.2025.11114495",
+     "title": "Do You Care About Your Positions? Users Under Liquidation Risk in Decentralized Lending Protocol",
+     "year": 2025,
+     "venue": "2025 IEEE International Conference on Blockchain and Cryptocurrency (ICBC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.24818/ida-cl/2021.27",
+     "title": "Crypto Based P2P Lending: Batch Liquidation",
+     "year": 2021,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.7732198",
+     "title": "Partial Liquidation and the Path of Forced Deleveraging in DeFi Lending",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1109/sp54263.2024.00257",
+     "title": "POMABuster: Detecting Price Oracle Manipulation Attacks in Decentralized Finance",
+     "year": 2024,
+     "venue": "2024 IEEE Symposium on Security and Privacy (SP)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.4803547",
+     "title": "An Analysis of Fixed-Spread Liquidation Lending in DeFi ⋆",
+     "year": 2024,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/978-3-658-39056-3_2",
+     "title": "Lending on the Blockchain",
+     "year": 2022,
+     "venue": "BestMasters",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.13187/bg.2021.4.1638",
+     "title": "Liquidation of Bashkir's Contractual Lending in 1725−1733",
+     "year": 2021,
+     "venue": "Bylye Gody",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.3389/fbloc.2026.1903202",
+     "title": "TOAD-ML: a trust-aware framework for validating oracle price feeds and detecting manipulation in decentralized finance",
+     "year": 2026,
+     "venue": "Frontiers in Blockchain",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.5209879",
+     "title": "AI-Driven Dynamic Collateralization in DeFi Lending: A Machine Learning Approach to Mitigating Liquidation Risks",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/978-3-658-39056-3",
+     "title": "Decentralized Lending",
+     "year": 2022,
+     "venue": "BestMasters",
+     "type": "book"
+    },
+    {
+     "doi": "10.31224/3242",
+     "title": "PROCLAIM: PROTOCOL-AGNOSTIC COLLATERAL LIQUIDATION AUCTION INTEGRATED MARKETPLACE",
+     "year": 2023,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1109/compsac69091.2026.00135",
+     "title": "OracleGuardian: Detecting Price Oracle Manipulation with Gradient-Guided Fuzzing",
+     "year": 2026,
+     "venue": "2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.4540333",
+     "title": "The Paradox of Adversarial Liquidation in Decentralised Lending",
+     "year": 2023,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/978-3-658-39056-3_1",
+     "title": "Introduction",
+     "year": 2022,
+     "venue": "BestMasters",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-3-658-39056-3_3",
+     "title": "Liquidations",
+     "year": 2022,
+     "venue": "BestMasters",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1007/978-3-658-39056-3_4",
+     "title": "Conclusion",
+     "year": 2022,
+     "venue": "BestMasters",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.2139/ssrn.4731133",
+     "title": "Default Data Manipulation in Marketplace Lending",
+     "year": 2024,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1145/3817054",
+     "title": "DeFiTrace: Event-Enriched Detection of Price Oracle Manipulation Across DeFi Transactions",
+     "year": 2026,
+     "venue": "ACM Transactions on Privacy and Security",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/qrs65678.2025.00073",
+     "title": "Flash Loan Attack is More Than Just Price Oracle Manipulation: A Comprehensive Empirical Study",
+     "year": 2025,
+     "venue": "2025 25th International Conference on Software Quality, Reliability and Security (QRS)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.2139/ssrn.4625578",
+     "title": "Optimal Liquidation Under Indirect Price Impact with Propagator",
+     "year": 2023,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.4428946",
+     "title": "Optimal Liquidation Under Indirect Price Impact with Propagator",
+     "year": 2023,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.4761080",
+     "title": "A Note on Optimal Liquidation with Linear Price Impact",
+     "year": 2024,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.36227/techrxiv.174361135.56428877/v1",
+     "title": "AI-Driven Dynamic Collateralization in DeFi Lending: A Machine Learning Approach to Mitigating Liquidation Risks",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.7632438",
+     "title": "Naming the Bias: Purchase-price Dependence in Large Language Model Liquidation Decisions",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.5110729",
+     "title": "FinTech Lending, Open Banking, and Data Manipulation",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.55277/researchhub.ylf5wjw7",
+     "title": "Best Price Alert New [Oracle 1Z0-829] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.s88yv0xk",
+     "title": "Best Price Alert New [Oracle 1Z0-1113] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.1007/s10693-020-00336-7",
+     "title": "Relationship Lending and Liquidation Under Imperfect Information",
+     "year": 2020,
+     "venue": "Journal of Financial Services Research",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.55277/researchhub.miv52o2y",
+     "title": "Best Price Alert New [Oracle 1Z0-1067] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.57l5n6ys",
+     "title": "Best Price Alert New [Oracle 1Z0-1049-24] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.71vzohtl",
+     "title": "Best Price Alert New [Oracle 1Z0-1050-24] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.de5uc06z",
+     "title": "Best Price Alert New [Oracle 1Z0-1049-25] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.6vs17xcf",
+     "title": "Best Price Alert New [Oracle 1Z0-915-1] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.v0ki5u1x",
+     "title": "Best Price Alert New [Oracle 1Z0-1052-25] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.bi9qllq9",
+     "title": "Best Price Alert New [Oracle 1Z0-1003-25] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.ii41o7b9",
+     "title": "Best Price Alert New [Oracle 1Z0-1095-24] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.w70aworf",
+     "title": "Best Price Alert New [Oracle 1Z0-1042-24] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.3e61gvp8",
+     "title": "Best Price Alert New [Oracle 1Z0-1057-23] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.r7bra1nf",
+     "title": "Best Price Alert New [Oracle 1Z0-1065-25] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.55277/researchhub.gc0inxs4",
+     "title": "Best Price Alert New [Oracle 1Z0-1096-24] Dumps PDF Released",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    }
+   ]
+  },
+  "C6": {
+   "query": "adversarial robustness bitcoin ethereum forecasting model",
+   "records": [
+    {
+     "doi": "10.2139/ssrn.4921210",
+     "title": "Bitcoin and Ethereum Volatility Forecasting with GARCH Models",
+     "year": 2024,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1007/s10614-026-11418-4",
+     "title": "Forecasting Bitcoin and Ethereum Prices Using CEEMDAN, Lempel-Ziv Complexity, and Permutation Entropy Informed Adaptive Model",
+     "year": 2026,
+     "venue": "Computational Economics",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/siu49456.2020.9302082",
+     "title": "Online price forecasting model using artificial intelligence for cryptocurrencies as Bitcoin, Ethereum and Ripple",
+     "year": 2020,
+     "venue": "2020 28th Signal Processing and Communications Applications Conference (SIU)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1109/icdmw.2019.00041",
+     "title": "Forecasting Ethereum STORJ Token Prices: Comparative Analyses of Applied Bitcoin Models",
+     "year": 2019,
+     "venue": "2019 International Conference on Data Mining Workshops (ICDMW)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.54691/bcpbm.v38i.3828",
+     "title": "Valuation and Forecasting of Cryptocurrency: Analysis of Bitcoin, Ethereum and Dogecoin",
+     "year": 2023,
+     "venue": "BCP Business &amp; Management",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.51257/a-v1-te6300",
+     "title": "Blockchain : Principes, Bitcoin et Ethereum - La chaîne de blocs de valeurs",
+     "year": 2022,
+     "venue": "Le traitement du signal et ses applications",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.6905798",
+     "title": "The Global and Local Impact of the Introduction of Bitcoin and Ethereum Exchange Traded Products (ETPs) on Bitcoin and Ethereum Liquidity and Returns",
+     "year": 2026,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.12660/rbfin.v23n1.2025.92777",
+     "title": "Forecasting Bitcoin and Ethereum risk measures through MSGARCH models",
+     "year": 2025,
+     "venue": "Brazilian Review of Finance",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.5091385",
+     "title": "Temporal Data Integration and Forecasting Prices for Bitcoin and Ethereum using Machine Learning and Deep Learning Techniques",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.31671/doujournal.1124970",
+     "title": "INVESTIGATION OF NONLINEAR CAUSESITY BETWEEN BITCOIN, ETHEREUM PRICES AND EXCHANGE INDEXES",
+     "year": 2022,
+     "venue": "Doğuş Üniversitesi Dergisi",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1109/csicc65765.2025.10967466",
+     "title": "Bitcoin Price Forecasting with Generative Adversarial Networks",
+     "year": 2025,
+     "venue": "2025 29th International Computer Conference, Computer Society of Iran (CSICC)",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.15659/3.sektor-sosyal-ekonomi.22.04.1785",
+     "title": "BİTCOİN İLE ETHEREUM ARASINDAKİ NEDENSELLİĞİN TRANSFER ENTROPİSİ İLE ANALİZİ",
+     "year": 2022,
+     "venue": "3. SEKTÖR SOSYAL EKONOMİ DERGİSİ",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.37307/b.978-3-503-18700-3",
+     "title": "Bitcoin, Ethereum &amp; Co.",
+     "year": 2019,
+     "venue": "",
+     "type": "monograph"
+    },
+    {
+     "doi": "10.54691/bcpbm.v44i.4792",
+     "title": "Price Prediction of Bitcoin, Ethereum and XRP Based on the ARMA Model",
+     "year": 2023,
+     "venue": "BCP Business &amp; Management",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.2139/ssrn.4193273",
+     "title": "Bitcoin and Ethereum -- A Decade of Risk/Return Analysis",
+     "year": 2022,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.5212392",
+     "title": "A Survey on Blockchain Security Applications Concerning Bitcoin and Ethereum",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.7240/jeps.938317",
+     "title": "Kriptopara Dinamikleri: Bitcoin Cash, Ethereum, Litecoin ve Ripple",
+     "year": 2021,
+     "venue": "International Journal of Advances in Engineering and Pure Sciences",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.31617/rd.knute.2026(02)",
+     "title": "Крипторинок як асиметрична дуополія: комплементарність і конкуренція між Bitcoin і Ethereum",
+     "year": 2026,
+     "venue": "",
+     "type": "report"
+    },
+    {
+     "doi": "10.2139/ssrn.3693387",
+     "title": "An Empirical Stochastic Volatility Model for Bitcoin Price Range Forecasting",
+     "year": 2020,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.3162537",
+     "title": "Expected Shortfall via Filtered Historical Simulation for Bitcoin and Ethereum",
+     "year": 2018,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.4364128",
+     "title": "Demand Elasticities of Bitcoin and Ethereum",
+     "year": 2023,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.4316/ejafb.2025.13214",
+     "title": "CRYPTOCURRENCY MARKET FORECASTING BASED ON GARCH-LSTM NEURAL NETWORKS: A CASE STUDY OF BITCOIN AND ETHEREUM",
+     "year": 2025,
+     "venue": "European Journal of Accounting, Finance &amp; Business",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.55041/ijsrem38524",
+     "title": "Forecasting Cryptocurrency Market Movements Based on Bitcoin, Ethereum, and Ripple Returns",
+     "year": 2024,
+     "venue": "INTERANTIONAL JOURNAL OF SCIENTIFIC RESEARCH IN ENGINEERING AND MANAGEMENT",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.26692/surjss.v57i02.7754",
+     "title": "Hybrid Deep Learning Model for Bitcoin and Ethereum Price Prediction using Sentiment Analysis",
+     "year": 2025,
+     "venue": "SINDH UNIVERSITY RESEARCH JOURNAL -SCIENCE SERIES",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1201/9780429325533-5",
+     "title": "Ethereum and Smart Contracts",
+     "year": 2019,
+     "venue": "Inside Blockchain, Bitcoin, and Cryptocurrencies",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.64628/ab.mx7sdwnaa",
+     "title": "Ethereum: the transformation that could see it overtake bitcoin",
+     "year": 2021,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.37609/akya.3425.c8342",
+     "title": "Performance Comparison of Regularized Regression Methods on the Modelling and Forecasting of Bitcoin and Ethereum Prices",
+     "year": 2025,
+     "venue": "Contemporary Business and Economic Issues III",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.31235/osf.io/jwmzt",
+     "title": "The Relationship of Online Discourse on the Values of Bitcoin and Ethereum",
+     "year": 2020,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.5220/0013061600003837",
+     "title": "Assessing Forecasting Model Robustness Through Curvature-Based Noise Perturbations",
+     "year": 2024,
+     "venue": "Proceedings of the 16th International Joint Conference on Computational Intelligence",
+     "type": "proceedings-article"
+    },
+    {
+     "doi": "10.1007/s00500-025-10980-7",
+     "title": "Trading strategy for Bitcoin and Ethereum by neural network model",
+     "year": 2026,
+     "venue": "Soft Computing",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1007/978-1-4842-8164-2_5",
+     "title": "Blockchain Implementations Overview: Bitcoin, Ethereum, and Hyperledger",
+     "year": 2022,
+     "venue": "Blockchain and Ethereum Smart Contract Solution Development",
+     "type": "book-chapter"
+    },
+    {
+     "doi": "10.1016/j.econlet.2019.108831",
+     "title": "Bubble regime identification in an attention-based model for Bitcoin and Ethereum price dynamics",
+     "year": 2020,
+     "venue": "Economics Letters",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.54691/bcpbm.v28i.2395",
+     "title": "The Time-varying Impact of Covid-19 Pandemic on Bitcoin and Ethereum: Evidence from Time Series Model",
+     "year": 2022,
+     "venue": "BCP Business &amp; Management",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.37282/991819.17.21",
+     "title": "From Bitcoin to Ethereum",
+     "year": 2017,
+     "venue": "Inference: International Review of Science",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.51805/jmbk.v7i1.500",
+     "title": "Pengaruh Volume, Volatilitas, dan Market Cap terhadap Return Bitcoin, Ethereum, BNB 2022-2024",
+     "year": 2026,
+     "venue": "Jurnal Manajemen Bisnis dan Keuangan",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.36227/techrxiv.171779422.29509780/v1",
+     "title": "Centralised vs. Decentralised Federated Load Forecasting: Who Holds the Key to Adversarial Attack Robustness?",
+     "year": 2024,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.20944/preprints202508.1672.v1",
+     "title": "Post-Quantum Security for Bitcoin and Ethereum: A Comprehensive Migration Framework",
+     "year": 2025,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.2139/ssrn.4064708",
+     "title": "Failure of Gold, Bitcoin and Ethereum as safe havens during the Ukraine-Russia war",
+     "year": 2022,
+     "venue": "",
+     "type": "posted-content"
+    },
+    {
+     "doi": "10.1016/j.aej.2024.03.080",
+     "title": "On fitting and forecasting the log-returns of Bitcoin and Ethereum exchange rates via a new sine-based logistic model and robust regression methods",
+     "year": 2024,
+     "venue": "Alexandria Engineering Journal",
+     "type": "journal-article"
+    },
+    {
+     "doi": "10.1201/9781003596394-4",
+     "title": "Bitcoin, Ethereum, and Algorand Blockchains",
+     "year": 2026,
+     "venue": "Mathematical Foundations of Blockchains",
+     "type": "book-chapter"
+    }
+   ]
+  }
+ }
+}

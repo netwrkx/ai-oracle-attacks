@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-03",
+ "index": "Crossref REST API (title/abstract/keyword match, from 2017)",
+ "queries": [
+  {
+   "query": "adversarial attack cryptocurrency price prediction",
+   "screened_relevant_title_hits": [
+    [
+     2024,
+     "Improved Generative Adversarial Network Stock Price Prediction Method",
+     "10.23880/oajda-16000111",
+     "Open Access Journal of Data Science and Artificial Intelligence"
+    ],
+    [
+     2024,
+     "SA-Attack: Speed-adaptive stealthy adversarial attack on trajectory prediction",
+     "10.1109/iv55156.2024.10588723",
+     "2024 IEEE Intelligent Vehicles Symposium (IV)"
+    ]
+   ]
+  },
+  {
+   "query": "adversarial example bitcoin price forecasting",
+   "screened_relevant_title_hits": [
+    [
+     2025,
+     "Bitcoin Price Forecasting with Generative Adversarial Networks",
+     "10.1109/csicc65765.2025.10967466",
+     "2025 29th International Computer Conference, Computer Society of Iran (CSICC)"
+    ]
+   ]
+  },
+  {
+   "query": "adversarial attack price oracle blockchain",
+   "screened_relevant_title_hits": [
+    [
+     2026,
+     "Oracle integrity under predatory attack: a calibrated jump-diffusion model with public-data evidence and a positivity-preserving numerical scheme",
+     "10.3389/fbloc.2026.1942124",
+     "Frontiers in Blockchain"
+    ],
+    [
+     2026,
+     "TOAD-ML: a trust-aware framework for validating oracle price feeds and detecting manipulation in decentralized finance",
+     "10.3389/fbloc.2026.1903202",
+     "Frontiers in Blockchain"
+    ],
+    [
+     2022,
+     "Defending Data Poisoning Attack via Trusted Platform Module and Blockchain Oracle",
+     "10.1109/icc45855.2022.9838252",
+     "ICC 2022 - IEEE International Conference on Communications"
+    ],
+    [
+     2023,
+     "Attack-tolerant Trajectory Prediction using Generative Adversarial Network Secured by Blockchain Application to the UAS-S4 Eh\u00e9catl",
+     "10.2514/6.2023-2192",
+     "AIAA SCITECH 2023 Forum"
+    ],
+    [
+     2025,
+     "Flash Loan Attack is More Than Just Price Oracle Manipulation: A Comprehensive Empirical Study",
+     "10.1109/qrs65678.2025.00073",
+     "2025 25th International Conference on Software Quality, Reliability and Security (QRS)"
+    ],
+    [
+     2022,
+     "Adversarial Attack using Neural Image Modification",
+     "10.36227/techrxiv.18012122",
+     ""
+    ],
+    [
+     2022,
+     "Adversarial Attack using Neural Image Modification",
+     "10.36227/techrxiv.18012122.v2",
+     ""
+    ],
+    [
+     2026,
+     "Secure Cloud Data Mining with Blockchain-Driven Privacy Protection and Adversarial Attack Mitigation",
+     "10.1109/icsscna68616.2026.11547126",
+     "2026 International Conference on Signal, Systems, and Computing for Next-Gen Automation (ICSSCNA)"
+    ],
+    [
+     2022,
+     "Adversarial Attack using Neural Image Modification",
+     "10.36227/techrxiv.18012122.v3",
+     ""
+    ],
+    [
+     2022,
+     "Adversarial Attack using Neural Image Modification",
+     "10.36227/techrxiv.18012122.v1",
+     ""
+    ],
+    [
+     2026,
+     "Adversarial Attack",
+     "10.1007/978-981-96-9404-4_11",
+     "Generative Adversarial Network"
+    ]
+   ]
+  },
+  {
+   "query": "evasion attack machine learning oracle DeFi",
+   "screened_relevant_title_hits": [
+    [
+     2026,
+     "Evasion/Adversarial Attack and\u00a0Defense",
+     "10.1007/978-3-032-20979-5_18",
+     "Computer Engineering Machine Learning and Neural Networks"
+    ],
+    [
+     2022,
+     "An Oracle-Less Machine-Learning Attack against Lookup-Table-based Logic Locking",
+     "10.1145/3526241.3530377",
+     "Proceedings of the Great Lakes Symposium on VLSI 2022"
+    ],
+    [
+     2024,
+     "EvadeDroid: A practical evasion attack on machine learning for black-box Android malware detection",
+     "10.1016/j.cose.2023.103676",
+     "Computers &amp; Security"
+    ],
+    [
+     2017,
+     "Adversarial Machine Learning in Malware Detection: Arms Race between Evasion Attack and Defense",
+     "10.1109/eisic.2017.21",
+     "2017 European Intelligence and Security Informatics Conference (EISIC)"
+    ],
+    [
+     2020,
+     "Model Evasion Attack on Intrusion Detection Systems using Adversarial Machine Learning",
+     "10.1109/ciss48834.2020.1570617116",
+     "2020 54th Annual Conference on Information Sciences and Systems (CISS)"
+    ]
+   ]
+  },
+  {
+   "query": "adversarial robustness cryptocurrency forecasting deep learning",
+   "screened_relevant_title_hits": [
+    [
+     2024,
+     "Theoretical Analysis and Review of Adversarial Robustness in Deep Learning",
+     "10.21275/sr24923124741",
+     "International Journal of Science and Research (IJSR)"
+    ],
+    [
+     2026,
+     "Adversarial-Robust Deep Reinforcement Learning for High-Frequency Cryptocurrency Trading with Explainable AI Framework",
+     "10.2139/ssrn.5798544",
+     ""
+    ],
+    [
+     2026,
+     "Adversarial-Robust Deep Reinforcement Learning for High-Frequency Cryptocurrency Trading with Explainable AI Framework",
+     "10.2139/ssrn.5799762",
+     ""
+    ],
+    [
+     2025,
+     "Beyond Accuracy: Adversarial Robustness of Deep Learning-Based Browser Fingerprinting Systems",
+     "10.64917/feaiml/volume02issue12-03",
+     "Frontiers in Emerging Artificial Intelligence and Machine Learning"
+    ],
+    [
+     2025,
+     "Adversarial-Robust Deep Reinforcement Learning\nfor High-Frequency Cryptocurrency Trading with\nExplainable AI Framework",
+     "10.21203/rs.3.rs-8214644/v1",
+     ""
+    ],
+    [
+     2026,
+     "Trustworthy Deep Learning: Robustness, Uncertainty Quantification, and Adversarial Resilience",
+     "10.70593/978-93-7185-510-5",
+     ""
+    ],
+    [
+     2024,
+     "Fine-Grained Distribution Guidance and Collaborative\u00a0Adversarial Generation for Deep Learning Robustness to Adversarial Attacks",
+     "10.2139/ssrn.5056765",
+     ""
+    ],
+    [
+     2024,
+     "Fine-Grained Distribution Guidance and Collaborative\u00a0Adversarial Generation for Deep Learning Robustness to Adversarial Attacks",
+     "10.2139/ssrn.5053396",
+     ""
+    ],
+    [
+     2026,
+     "Benchmarking Adversarial Robustness of Deep Learning Models for Perturbation Response Prediction (e.g., scGen, CellOT)",
+     "10.14293/pr2199.003579.v1",
+     ""
+    ],
+    [
+     2026,
+     "Benchmarking Adversarial Robustness of Deep Learning Models for Perturbation Response Prediction (e.g., scGen, CellOT)",
+     "10.14293/pr2199.003579.v2",
+     ""
+    ],
+    [
+     2025,
+     "A Context-Enriched Hybrid ARIMAX\u2013Deep Learning Framework for Robust Cryptocurrency Price Forecasting",
+     "10.5220/0013713700003985",
+     "Proceedings of the 21st International Conference on Web Information Systems and Technologies"
+    ],
+    [
+     2025,
+     "Adversarial Robustness for Deep Learning-based Wildfire Prediction Models",
+     "10.20944/preprints202501.0279.v1",
+     ""
+    ],
+    [
+     2026,
+     "Adversarial Robustness of Deep Learning\u2013Based Network Intrusion Detection Under Encrypted Traffic",
+     "10.4018/979-8-2600-0363-3.ch005",
+     "Robust Deep Learning for Network Intrusion Detection Under Adversarial Attacks"
+    ],
+    [
+     2023,
+     "Adversarial robustness in meta-learning and contrastive learning",
+     "10.1016/b978-0-12-824020-5.00028-4",
+     "Adversarial Robustness for Machine Learning"
+    ],
+    [
+     2026,
+     "Adversarial Robustness in Deep Learning-Based Network Intrusion Detection Systems Attack Vectors, Defence Mechanisms, and Evaluation Frameworks",
+     "10.4018/979-8-2600-0363-3.ch001",
+     "Robust Deep Learning for Network Intrusion Detection Under Adversarial Attacks"
+    ],
+    [
+     2025,
+     "Adversarial Robustness for Deep Learning-Based Wildfire Prediction Models",
+     "10.3390/fire8020050",
+     "Fire"
+    ],
+    [
+     2023,
+     "Adversarial Robustness for Machine Learning",
+     "10.1016/c2020-0-01078-9",
+     ""
+    ]
+   ]
+  }
+ ]
+}

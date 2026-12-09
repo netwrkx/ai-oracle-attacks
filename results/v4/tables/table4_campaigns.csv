@@ -1,0 +1,8 @@
+Defence,1 h,2 h,3 h,6 h,24 h,"No attack, 24 h"
+No defence,100.0,100.0,100.0,100.0,100.0,0.0
+"Input filter, 5% threshold",28.6,68.8,77.7,92.7,100.0,9.0
+"Input filter, 1% threshold",84.8,96.1,97.5,99.4,100.0,1.7
+"Rate limit, d at 5% rejection",2.9,48.0,92.0,99.8,100.0,3.3
+"Rate limit, d at 1% rejection",38.4,98.8,99.8,100.0,100.0,1.7
+Filter (5%) and rate limit (5%),3.1,41.7,82.2,95.1,100.0,9.4
+Deviation check with reject-and-hold (5%),41.1,58.2,77.3,81.8,86.9,44.7

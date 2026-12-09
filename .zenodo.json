@@ -1,0 +1,11 @@
+{
+  "title": "Defending machine-learning price oracles that do not beat the last price: code, data hashes and results",
+  "upload_type": "software",
+  "description": "Code, configuration, seeds, data hashes and result tables for a study of bounded single-hour and multi-hour attacks on machine-learning ETH/USDT price oracles, with an input-anomaly filter and a deviation check, replayed on a lending contract on a local Hardhat network.",
+  "creators": [
+    {"name": "Adebowale, Samson", "affiliation": "Southern Federal University"},
+    {"name": "Sajadi, Faezeh Sadat", "affiliation": "Southern Federal University"}
+  ],
+  "license": "MIT",
+  "keywords": ["blockchain oracle", "price oracle", "adversarial machine learning", "decentralized finance", "anomaly detection", "deviation check"]
+}

@@ -1,8 +1,8 @@
-# AI price oracle under bounded evasion attacks: code, data and results
+# Machine-learning price oracles under bounded attacks: code, data and results
 
-Code, configuration, data and results for the paper "Investigating the Vulnerability of AI Oracles in
-Web3 Systems to Adversarial Attacks and Methods for Their Protection" (MSc research project, Southern
-Federal University (SFEDU)).
+Code, configuration, seeds, data hashes and results for the paper "Defending Machine-Learning Price Oracles
+That Do Not Beat the Last Price: Input Filters and Deviation Checks Under Adaptive and Multi-Hour Attacks"
+(Southern Federal University (SFEDU)). Tagged releases are archived on Zenodo, which assigns each a DOI. How to cite: `CITATION.cff`.
 
 ## Layout
 
@@ -11,9 +11,10 @@ src/
   config.json        all settings (data split, models, eps grid, margins, seeds, attack parameters)
   experiment.py      forecasters, attacks, filter, outcomes, statistics; modes select | run | ablation | strongest
   postprocess.py     fallbacks, deviation check, analytic bound vs PGD, data checks (from hour-level files)
+  campaign.py        multi-hour attack campaigns against a sequential oracle (filter, deviation check, both)
   model_checks.py    latency over 10,000 runs; search-based check of the deviation-check attacker
   replay_onchain.py  replays scenarios on Hardhat against contracts/LendingV4.sol
-  paper_numbers.py   every number quoted in the report and the paper, with assertions
+  paper_numbers.py   every number quoted in the paper, with assertions; writes the paper's Tables 1 to 4 as CSV
   make_figures.py    Figures 1 and 2
 contracts/LendingV4.sol   oracle, lending contract (collateral, health factor, close factor, bonus), harness
 onchain.js                Node driver for one replay chunk (called by replay_onchain.py)
@@ -21,6 +22,7 @@ data/                     12 monthly Binance files and SHA256SUMS
 results/v4/               final results (the Stage 4 v4 report and the paper)
 results/v3/               earlier run with the minimal contract (ablation and strongest-attack tables are cited from here)
 legacy/v3/                the minimal v3 contract and its driver, superseded by LendingV4.sol
+docs/literature_search.md databases, queries, dates and screened records of the literature search
 ```
 
 ## What it does
@@ -82,8 +84,10 @@ python src/experiment.py run   --data data --out results/v4      # about 65 min 
 python src/postprocess.py      --run results/v4 --data data      # about 30 s
 python src/model_checks.py     --run results/v4 --data data      # run alone, because it times the oracle
 python src/replay_onchain.py   --run results/v4                  # about 45 min; resumable
+python src/campaign.py         --run results/v4 --data data      # about 2 h on 2 cores (12 model-seed runs)
 python src/make_figures.py     --run results/v4 --out results/v4/figures
 python src/paper_numbers.py    --run results/v4 --v3 results/v3 --out results/v4/paper_numbers.json
+                                # also writes results/v4/tables/table1..table4 (the paper's Tables 1 to 4)
 
 python src/experiment.py ablation  --data data --out results/v3  # adaptive-PGD ablation, main seed
 python src/experiment.py strongest --data data --out results/v3  # 5-restart adaptive PGD plus line search
@@ -105,7 +109,9 @@ script reproduces their content, with slightly different fonts.
 | `run_meta.json` | configuration, thresholds, false-rejection rates, data hashes, versions |
 | `hourly/*.npz` | per hour: clean and fallback prices, published price and rejection flag of every scenario |
 | `post/` | fallbacks, deviation check, analytic bound, data checks, latency, continuity, paired tests and criteria for `best_with_analytic` |
-| `onchain_v4/` | on-chain outcome, liquidator profit and gas per scenario, and replay metadata |
+| `onchain_v4/scenarios.csv` | the 255 replayed scenarios (seed, condition, attack, eps, threshold), with on-chain outcome, agreement with Python, liquidator profit and gas; `meta.json` has the replay metadata |
+| `campaign/` | multi-hour campaigns: success within 1 to 24 hours per model, seed, eps, defence and margin (`campaign.csv`), the attack-free sequential oracle (`benign_sequential.csv`) and per-campaign flags for the bootstrap (`starts.csv.gz`) |
+| `tables/` | the paper's Tables 1 to 4 as CSV, written by `paper_numbers.py` |
 | `paper_numbers.json` | every number quoted in the documents |
 | `reproducibility.json` | data hashes, archive URLs, declared and installed versions |
 | `logs/` | console logs of the runs |
@@ -117,10 +123,13 @@ script reproduces their content, with slightly different fonts.
 
 ## Limits
 
-The testbed is a local Hardhat network with a single-asset lending contract, not a live protocol. Each test
-hour is a separate attack; multi-hour campaigns are not modelled, nor is the cost of moving a market price.
-The attacker perturbs prices only. No model here forecasts the hourly price significantly better than the
-last price, so the learned oracles largely pass the last price through.
+The testbed is a local Hardhat network with a single-asset lending contract, not a live protocol. The main
+experiment treats each test hour as a separate attack; `campaign.py` removes this assumption with a greedy
+attacker who controls one new close per hour for up to 24 hours. The cost of moving a market price is
+estimated in the paper from order-book depth but not modelled. The attacker perturbs prices only. No model here
+forecasts the hourly price significantly better than the last price, so the learned oracles largely pass the
+last price through; the on-chain replay is a consistency check of the contract arithmetic, not a model of a
+live liquidation market.
 
 ## Licence
 
