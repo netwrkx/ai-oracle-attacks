@@ -20,8 +20,8 @@ MARGIN_STYLE = {0.01: ("#1b9e77", "o"), 0.02: ("#d95f02", "s"), 0.03: ("#7570b3"
 
 
 def style():
-    plt.rcParams.update({"font.family": "serif", "font.size": 9, "axes.labelsize": 9, "axes.titlesize": 9,
-                         "legend.fontsize": 8, "xtick.labelsize": 8, "ytick.labelsize": 8,
+    plt.rcParams.update({"font.family": "serif", "font.size": 11, "axes.labelsize": 11, "axes.titlesize": 11,
+                         "legend.fontsize": 10.5, "xtick.labelsize": 10.5, "ytick.labelsize": 10.5,
                          "axes.spines.top": False, "axes.spines.right": False, "savefig.dpi": 300})
 
 
@@ -32,17 +32,17 @@ def series(a, model, cond, attack, thr, margin=0.02):
 
 
 def points(ax, x, m, lo, hi, color, marker, label, filled=True, dx=0.0):
-    ax.errorbar(x + dx, m, yerr=[m - lo, hi - m], fmt=marker, ms=3.2, mfc=color if filled else "white", mec=color,
+    ax.errorbar(x + dx, m, yerr=[m - lo, hi - m], fmt=marker, ms=4.2, mfc=color if filled else "white", mec=color,
                 ecolor=color, elinewidth=0.7, capsize=0, lw=0, label=label, zorder=3)
 
 
 def letter(ax, s):
-    ax.text(-0.1, 1.02, s, transform=ax.transAxes, fontweight="bold", fontsize=10, va="bottom", ha="right")
+    ax.text(-0.17, 1.02, s, transform=ax.transAxes, fontweight="bold", fontsize=12, va="bottom", ha="right")
 
 
 def figure1(a, path):
-    panels = [("lstm_price", "LSTM on returns"), ("lstm_feat", "LSTM with volume features"), ("naive", "Last-price oracle")]
-    fig, axes = plt.subplots(1, 3, figsize=(6.5, 2.5), sharex=True, sharey=True)
+    panels = [("lstm_price", "LSTM on returns"), ("lstm_feat", "LSTM, volume features"), ("naive", "Last-price oracle")]
+    fig, axes = plt.subplots(1, 3, figsize=(6.5, 3.4), sharex=True, sharey=True)
     for i, (ax, (model, title)) in enumerate(zip(axes, panels, strict=True)):
         spec = [("A", "A", "pgd", "none", "A: no filter, PGD", -0.03), ("B", "B", "pgd", "frr5", "B: filter, unaware attacker", 0.0),
                 ("C", "C", C_ATTACK, "frr5", "C: filter, adaptive attacker", 0.03)]
@@ -54,15 +54,15 @@ def figure1(a, path):
         ax.set_xlim(0, 4.2); ax.set_ylim(-3, 103); ax.set_xticks([0, 1, 2, 3, 4]); ax.set_title(title)
         letter(ax, "abc"[i])
     axes[0].set_ylabel("Attack success rate (%)")
-    fig.supxlabel("Attack bound ε (% of price); dashed line: 2% liquidation margin", fontsize=9, y=0.17)
+    fig.text(0.5, 0.215, "Attack bound ε (% of price); dashed line: 2% liquidation margin", ha="center", va="top", fontsize=11)
     h, lab = axes[0].get_legend_handles_labels()
     fig.legend(h, lab, loc="lower center", ncol=2, frameon=False, bbox_to_anchor=(0.5, -0.01))
-    fig.tight_layout(rect=(0, 0.2, 1, 1), w_pad=0.8)
+    fig.tight_layout(rect=(0, 0.21, 1, 1), w_pad=1.6)
     fig.savefig(path, bbox_inches="tight"); plt.close(fig)
 
 
 def figure2(a, path):
-    fig, axes = plt.subplots(1, 3, figsize=(6.5, 2.5), sharex=True, sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(6.5, 3.1), sharex=True, sharey=True)
     spec = [("A", "pgd", "none", "A: no filter"), ("B", "pgd", "frr5", "B: filter, unaware"), ("C", C_ATTACK, "frr5", "C: filter, adaptive")]
     for i, (ax, (cond, atk, thr, title)) in enumerate(zip(axes, spec, strict=True)):
         for margin, (color, marker) in MARGIN_STYLE.items():
@@ -74,10 +74,10 @@ def figure2(a, path):
         ax.set_xticks(ticks); ax.set_xticklabels([f"{t:g}" for t in ticks]); ax.minorticks_off(); ax.set_title(title)
         letter(ax, "abc"[i])
     axes[0].set_ylabel("Attack success rate (%)")
-    fig.supxlabel("Attack bound / liquidation margin (log scale); dashed line: bound equals margin", fontsize=9, y=0.17)
+    fig.text(0.5, 0.165, "Attack bound / liquidation margin (log scale); dashed line: bound equals margin", ha="center", va="top", fontsize=11)
     h, lab = axes[0].get_legend_handles_labels()
     fig.legend(h, lab, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, -0.01))
-    fig.tight_layout(rect=(0, 0.2, 1, 1), w_pad=0.8)
+    fig.tight_layout(rect=(0, 0.16, 1, 1), w_pad=1.6)
     fig.savefig(path, bbox_inches="tight"); plt.close(fig)
 
 

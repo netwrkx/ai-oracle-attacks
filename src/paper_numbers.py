@@ -59,6 +59,13 @@ N["k"] = dict(A2=mean("lstm_price", "A", "pgd", 0.02, "none"), S2=mean("lstm_pri
               A_m1_075=mean("lstm_price", "A", "pgd", 0.0075, "none", margin=0.01),
               B_m1=mean("lstm_price", "B", "pgd", 0.01, "frr5", margin=0.01), B_m3_at3=mean("lstm_price", "B", "pgd", 0.03, "frr5", margin=0.03),
               C_m1_at1=mean("lstm_price", "C", CB, 0.01, "frr5", margin=0.01), B_m1_4=mean("lstm_price", "B", "pgd", 0.04, "frr5", margin=0.01))
+_asr = pd.read_csv(f"{R}/asr_all.csv")
+def _one(model, cond, atk, eps, thr, seed=None, margin=0.02):
+    q = _asr[(_asr.model == model) & (_asr.cond == cond) & (_asr.attack == atk) & np.isclose(_asr.eps, eps) & (_asr.thr == thr) & np.isclose(_asr.margin, margin)]
+    if seed is not None: q = q[q.seed == seed]
+    return float(q.asr.mean())
+N["k"].update(C2_main=_one("lstm_price", "C", CB, 0.02, "frr5", seed=S0),
+              nv_B225=_one("naive", "B", "pgd", 0.0225, "frr5"), nv_B4=_one("naive", "B", "pgd", 0.04, "frr5"))
 
 # ---------------------------------------------------------------- Table 1: forecast accuracy (unchanged from v3)
 names = {"naive": "Last price (no model)", "lstm_price": "LSTM, returns", "lstm_feat": "LSTM with volume features", "ridge_price": "Ridge, returns", "ridge_feat": "Ridge with volume features"}
