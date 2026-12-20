@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite them as below."
-title: "Defending machine-learning price oracles that do not beat the last price: code, data hashes and results"
+title: "Evaluating an input-anomaly filter for an ETHUSDT price oracle in a local testbed: code, data hashes and results"
 type: software
 authors:
   - given-names: Samson
@@ -11,8 +11,8 @@ authors:
     affiliation: Southern Federal University
 repository-code: "https://github.com/netwrkx/ai-oracle-attacks"
 license: MIT
-version: "1.1.0"
-date-released: "2026-12-09"
+version: "1.2.0"
+date-released: "2026-12-20"
 keywords:
   - blockchain oracle
   - adversarial machine learning

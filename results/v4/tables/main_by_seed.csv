@@ -1,0 +1,91 @@
+row,column,seed,liquidations,updates,pct
+No attack,No filter,42,0,1464,0.0
+No attack,No filter,1,0,1464,0.0
+No attack,No filter,2,0,1464,0.0
+No attack,No filter,3,0,1464,0.0
+No attack,No filter,4,0,1464,0.0
+No attack,No filter,5,0,1464,0.0
+No attack,No filter,6,0,1464,0.0
+No attack,No filter,7,0,1464,0.0
+No attack,No filter,8,0,1464,0.0
+No attack,No filter,9,0,1464,0.0
+No attack,"Filter, 5% threshold",42,5,1464,0.34
+No attack,"Filter, 5% threshold",1,5,1464,0.34
+No attack,"Filter, 5% threshold",2,5,1464,0.34
+No attack,"Filter, 5% threshold",3,5,1464,0.34
+No attack,"Filter, 5% threshold",4,5,1464,0.34
+No attack,"Filter, 5% threshold",5,5,1464,0.34
+No attack,"Filter, 5% threshold",6,5,1464,0.34
+No attack,"Filter, 5% threshold",7,5,1464,0.34
+No attack,"Filter, 5% threshold",8,5,1464,0.34
+No attack,"Filter, 5% threshold",9,5,1464,0.34
+No attack,"Filter, 1% threshold",42,1,1464,0.07
+No attack,"Filter, 1% threshold",1,1,1464,0.07
+No attack,"Filter, 1% threshold",2,1,1464,0.07
+No attack,"Filter, 1% threshold",3,1,1464,0.07
+No attack,"Filter, 1% threshold",4,1,1464,0.07
+No attack,"Filter, 1% threshold",5,1,1464,0.07
+No attack,"Filter, 1% threshold",6,1,1464,0.07
+No attack,"Filter, 1% threshold",7,1,1464,0.07
+No attack,"Filter, 1% threshold",8,1,1464,0.07
+No attack,"Filter, 1% threshold",9,1,1464,0.07
+Attacker unaware of the filter (PGD),No filter,42,1451,1464,99.11
+Attacker unaware of the filter (PGD),No filter,1,1460,1464,99.73
+Attacker unaware of the filter (PGD),No filter,2,1464,1464,100.0
+Attacker unaware of the filter (PGD),No filter,3,1455,1464,99.39
+Attacker unaware of the filter (PGD),No filter,4,1463,1464,99.93
+Attacker unaware of the filter (PGD),No filter,5,1463,1464,99.93
+Attacker unaware of the filter (PGD),No filter,6,1464,1464,100.0
+Attacker unaware of the filter (PGD),No filter,7,1464,1464,100.0
+Attacker unaware of the filter (PGD),No filter,8,1454,1464,99.32
+Attacker unaware of the filter (PGD),No filter,9,1464,1464,100.0
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",42,238,1464,16.26
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",1,142,1464,9.7
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",2,149,1464,10.18
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",3,225,1464,15.37
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",4,149,1464,10.18
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",5,51,1464,3.48
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",6,160,1464,10.93
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",7,62,1464,4.23
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",8,261,1464,17.83
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",9,69,1464,4.71
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",42,1027,1464,70.15
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",1,826,1464,56.42
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",2,818,1464,55.87
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",3,965,1464,65.92
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",4,1075,1464,73.43
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",5,652,1464,44.54
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",6,901,1464,61.54
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",7,780,1464,53.28
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",8,1015,1464,69.33
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",9,835,1464,57.04
+Attacker aware of the filter,No filter,42,1451,1464,99.11
+Attacker aware of the filter,No filter,1,1460,1464,99.73
+Attacker aware of the filter,No filter,2,1464,1464,100.0
+Attacker aware of the filter,No filter,3,1455,1464,99.39
+Attacker aware of the filter,No filter,4,1463,1464,99.93
+Attacker aware of the filter,No filter,5,1463,1464,99.93
+Attacker aware of the filter,No filter,6,1464,1464,100.0
+Attacker aware of the filter,No filter,7,1464,1464,100.0
+Attacker aware of the filter,No filter,8,1454,1464,99.32
+Attacker aware of the filter,No filter,9,1464,1464,100.0
+Attacker aware of the filter,"Filter, 5% threshold",42,1318,1464,90.03
+Attacker aware of the filter,"Filter, 5% threshold",1,1310,1464,89.48
+Attacker aware of the filter,"Filter, 5% threshold",2,1314,1464,89.75
+Attacker aware of the filter,"Filter, 5% threshold",3,1317,1464,89.96
+Attacker aware of the filter,"Filter, 5% threshold",4,1272,1464,86.89
+Attacker aware of the filter,"Filter, 5% threshold",5,1308,1464,89.34
+Attacker aware of the filter,"Filter, 5% threshold",6,1313,1464,89.69
+Attacker aware of the filter,"Filter, 5% threshold",7,1299,1464,88.73
+Attacker aware of the filter,"Filter, 5% threshold",8,1327,1464,90.64
+Attacker aware of the filter,"Filter, 5% threshold",9,1310,1464,89.48
+Attacker aware of the filter,"Filter, 1% threshold",42,1448,1464,98.91
+Attacker aware of the filter,"Filter, 1% threshold",1,1451,1464,99.11
+Attacker aware of the filter,"Filter, 1% threshold",2,1454,1464,99.32
+Attacker aware of the filter,"Filter, 1% threshold",3,1448,1464,98.91
+Attacker aware of the filter,"Filter, 1% threshold",4,1436,1464,98.09
+Attacker aware of the filter,"Filter, 1% threshold",5,1452,1464,99.18
+Attacker aware of the filter,"Filter, 1% threshold",6,1454,1464,99.32
+Attacker aware of the filter,"Filter, 1% threshold",7,1452,1464,99.18
+Attacker aware of the filter,"Filter, 1% threshold",8,1448,1464,98.91
+Attacker aware of the filter,"Filter, 1% threshold",9,1454,1464,99.32

@@ -1,8 +1,12 @@
 # Machine-learning price oracles under bounded attacks: code, data and results
 
-Code, configuration, seeds, data hashes and results for the paper "Defending Machine-Learning Price Oracles
-That Do Not Beat the Last Price: Input Filters and Deviation Checks Under Adaptive and Multi-Hour Attacks"
-(Southern Federal University (SFEDU)). Tagged releases are archived on Zenodo, which assigns each a DOI. How to cite: `CITATION.cff`.
+Code, configuration, seeds, data hashes and results for the course paper "Evaluating an Input-Anomaly Filter
+for an ETHUSDT Price Oracle in a Local Testbed" (Southern Federal University (SFEDU)). How to cite: `CITATION.cff`.
+
+The paper's main comparison (Table 1 and Figure 1) is built from saved outputs by `src/main_comparison.py`;
+the counts behind every percentage are in `results/v4/tables/main_comparison.csv` (per seed in
+`main_by_seed.csv`) and the costs in `main_cost.csv`. `docs/report_versions.md` explains why the figures differ
+from earlier course reports.
 
 ## Layout
 
@@ -15,7 +19,8 @@ src/
   model_checks.py    latency over 10,000 runs; search-based check of the deviation-check attacker
   replay_onchain.py  replays scenarios on Hardhat against contracts/LendingV4.sol
   paper_numbers.py   every number quoted in the paper, with assertions; writes the paper's Tables 1 to 4 as CSV
-  make_figures.py    Figures 1 and 2
+  make_figures.py    Figures 1 and 2 of the Stage 4 report
+  main_comparison.py the paper's main table and figure: the same oracle with and without the filter, with counts
 contracts/LendingV4.sol   oracle, lending contract (collateral, health factor, close factor, bonus), harness
 onchain.js                Node driver for one replay chunk (called by replay_onchain.py)
 data/                     12 monthly Binance files and SHA256SUMS

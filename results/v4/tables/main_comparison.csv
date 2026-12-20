@@ -1,0 +1,10 @@
+row,column,condition,attack,eps_pct,threshold,liquidations,updates,pct,mean_of_seeds_pct,seed_min_pct,seed_max_pct,via_stale_price,on_chain
+No attack,No filter,benign,none,0.0,none,0,14640,0.0,0.0,0.0,0.0,0,True
+No attack,"Filter, 5% threshold",benign,none,0.0,frr5,50,14640,0.34,0.34,0.34,0.34,50,True
+No attack,"Filter, 1% threshold",benign,none,0.0,frr1,10,14640,0.07,0.07,0.07,0.07,10,True
+Attacker unaware of the filter (PGD),No filter,A,pgd,2.0,none,14602,14640,99.74,99.74,99.11,100.0,0,True
+Attacker unaware of the filter (PGD),"Filter, 5% threshold",B,pgd,2.0,frr5,1506,14640,10.29,10.29,3.48,17.83,49,True
+Attacker unaware of the filter (PGD),"Filter, 1% threshold",B,pgd,2.0,frr1,8894,14640,60.75,60.75,44.54,73.43,9,True
+Attacker aware of the filter,No filter,A,pgd,2.0,none,14602,14640,99.74,99.74,99.11,100.0,0,True
+Attacker aware of the filter,"Filter, 5% threshold",C,best_with_analytic,2.0,frr5,13088,14640,89.4,89.4,86.89,90.64,0,True
+Attacker aware of the filter,"Filter, 1% threshold",C,best_with_analytic,2.0,frr1,14497,14640,99.02,99.02,98.09,99.32,0,True
